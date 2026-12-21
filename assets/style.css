@@ -123,3 +123,50 @@ footer.site{border-top:1px solid #c2943a66;background:#17110c;color:#cdbb98;padd
 .pecas-grade .mini .mock{transform:scale(.8)}
 .pecas-grade .mini .mock-tapete{transform:perspective(700px) rotateX(38deg) scale(.72)}
 @media(max-width:900px){.gerador-grid{grid-template-columns:1fr}.palco{min-height:440px;padding:24px}}
+
+/* pecas: mesmo design system da home (verde/dourado, Cormorant+EB Garamond) */
+body.page-pecas{background:#0d1a14;color:#efe8d8;font:19px/1.6 'EB Garamond',Georgia,serif;padding-bottom:96px}
+body.page-pecas h1,body.page-pecas h2,body.page-pecas h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;letter-spacing:-.01em;color:#efe8d8}
+body.page-pecas h1{font-size:clamp(2.7rem,7.5vw,5rem);line-height:1}
+body.page-pecas h2{font-size:clamp(2.2rem,5vw,3.5rem)}
+body.page-pecas a{color:#d3b97f}
+body.page-pecas header.site{background:#08100cee;border-bottom:1px solid #d3b97f40}
+body.page-pecas .brand b{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;color:#d3b97f}
+body.page-pecas .brand b span{color:#efe8d8}
+body.page-pecas .brand small{color:#cfc7b4}
+body.page-pecas header.site nav{border:1px solid #d3b97f40;border-radius:99px;background:#ffffff0a;padding:6px 14px}
+body.page-pecas header.site nav a{color:#efe8d8;font-size:1rem}
+body.page-pecas header.site nav a:hover{background:#ffffff14;color:#fff}
+body.page-pecas header.site nav a.nav-cta{background:#d3b97f;color:#10150f;box-shadow:none;font-weight:600}
+body.page-pecas .answer{background:#ffffff08;border:1px solid #d3b97f66;outline:1px solid #d3b97f33;outline-offset:-10px;border-radius:2px;box-shadow:none;color:#efe8d8;padding:30px clamp(22px,4vw,40px);max-width:none}
+body.page-pecas .gerador-grid label{font-weight:400;margin:16px 0 2px}
+body.page-pecas .gerador-grid input[type=text]{width:100%;padding:12px 16px;margin:4px 0 12px;background:#fff;color:#151a2b;border:0;border-radius:12px;font:inherit}
+body.page-pecas .gerador-grid input[type=text]::placeholder{color:#6f6050}
+body.page-pecas .gerador-grid input[type=text]:focus-visible{outline:3px solid #d3b97f;outline-offset:2px}
+body.page-pecas .cor-chips button,body.page-pecas .peca-chips button{border:1px solid #8890b8;background:none;color:#efe8d8;border-radius:99px;padding:8px 16px;cursor:pointer;font:inherit;font-weight:400;transition:.2s}
+body.page-pecas .cor-chips button:hover,body.page-pecas .peca-chips button:hover{border-color:#d3b97f}
+body.page-pecas .cor-chips button[aria-pressed=true],body.page-pecas .peca-chips button[aria-pressed=true]{background:#b89a5e;color:#151a2b;border-color:#b89a5e}
+body.page-pecas .cta{background:#d3b97f;border:2px solid #d3b97f;color:#10150f!important;border-radius:99px;padding:13px 24px;font:600 1.05rem 'EB Garamond',Georgia,serif;box-shadow:none;transition:transform .2s}
+body.page-pecas .cta:hover{transform:translateY(-3px);box-shadow:none}
+body.page-pecas .cta.gold{background:#d3b97f;color:#10150f!important}
+body.page-pecas .cta.ghost{background:transparent;color:#d3b97f!important}
+body.page-pecas .note{color:#cfc7b4}
+body.page-pecas .palco{background:radial-gradient(ellipse at 50% 36%,#1f4433,#08100c 80%);border:1px solid #d3b97f66;border-radius:2px;outline:1px solid #d3b97f33;outline-offset:-10px}
+body.page-pecas #p-significado{color:#cfc7b4}
+body.page-pecas .pecas-grade button{background:#ffffff08;border:1px solid #d3b97f40;border-radius:2px;color:#efe8d8;font:500 1.25rem 'Cormorant Garamond',Georgia,serif;padding:16px;transition:border-color .2s}
+body.page-pecas .pecas-grade button:hover{border-color:#d3b97f}
+body.page-pecas .pecas-grade button[aria-pressed=true]{border-color:#d3b97f;outline:1px solid #d3b97f;outline-offset:-6px}
+body.page-pecas .pecas-grade button small{font:400 .9rem 'EB Garamond',Georgia,serif;color:#cfc7b4}
+body.page-pecas .pecas-grade .mini{background:radial-gradient(ellipse at 50% 36%,#1f4433,#08100c 80%);border:1px solid #d3b97f33;border-radius:2px}
+body.page-pecas details.faq-item{background:#ffffff08;border:1px solid #d3b97f40;border-radius:2px}
+body.page-pecas details.faq-item[open]{border-color:#d3b97f;box-shadow:none}
+body.page-pecas summary{font-weight:600}
+body.page-pecas summary:after{background:#ffffff14;color:#d3b97f}
+body.page-pecas details[open] summary:after{background:#d3b97f;color:#10150f}
+body.page-pecas details.faq-item p{color:#e6ddc9}
+body.page-pecas footer.site{background:#08100c;border-top:1px solid #d3b97f40;color:#cfc7b4}
+body.page-pecas footer.site a{color:#d3b97f}
+body.page-pecas .sticky-cta{background:#08100cee;border:1px solid #d3b97f66;color:#efe8d8;box-shadow:0 20px 48px #0008}
+body.page-pecas .sticky-cta span{color:#cfc7b4}
+body.page-pecas #progress{background:#d3b97f}
+@media(max-width:620px){body.page-pecas header.site nav{border:0;background:none;padding:0}body.page-pecas .cta{padding:12px 18px}}

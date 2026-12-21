@@ -130,8 +130,8 @@ dialog#modal img{width:100%;max-height:68vh;object-fit:contain;padding:18px;back
   <div>
     <h2>Gere o brasão da sua família</h2>
     <p style="margin:20px 0">Escreva os dois sobrenomes e escolha só a cor: o brasão nasce na hora, desenhado — escudo quartelado, símbolo de cada família, elmo, louros e lema. A partir de R$ 49,90, pagamento integral no Pix e envio imediato após a confirmação.</p>
-    <label>Primeiro sobrenome<input id="a" value="Silva" maxlength="20" autocomplete="off"></label>
-    <label>Segundo sobrenome<input id="b" value="Santos" maxlength="20" autocomplete="off"></label>
+    <label>Primeiro sobrenome<input id="a" placeholder="Ex.: Silva" maxlength="20" autocomplete="off"></label>
+    <label>Segundo sobrenome<input id="b" placeholder="Ex.: Santos" maxlength="20" autocomplete="off"></label>
     <p>Escolha a cor</p><div class="chips" id="cores"></div>
     <div class="gerador-acoes">
       <button class="btn" id="pedir">Copiar pedido e abrir o Instagram</button>
@@ -226,7 +226,7 @@ function desenha(){
   const a=$('#a').value.trim(),b=$('#b').value.trim();
   atual=BrasaoGerador.gerar(a,b,cor);
   $('#escudo').innerHTML=atual.svg;
-  $('#significado').textContent=(a||'Primeiro sobrenome')+': '+atual.simboloA+' · '+(b||a||'segundo sobrenome')+': '+atual.simboloB+' · lema “'+atual.lema.toLowerCase()+'”';
+  $('#significado').textContent=(!a&&!b?'Exemplo — digite os sobrenomes da sua família. ':'')+(a||'Primeiro sobrenome')+': '+atual.simboloA+' · '+(b||a||'segundo sobrenome')+': '+atual.simboloB+' · lema “'+atual.lema.toLowerCase()+'”';
 }
 $('#a').oninput=$('#b').oninput=desenha;
 chips('#cores',BrasaoGerador.PALETAS.map(p=>p.nome),i=>{cor=i;desenha()});
