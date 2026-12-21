@@ -201,6 +201,8 @@ body.page-pedido .brand{justify-content:center;text-align:center}
 body.page-pedido .brand b{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;color:#d3b97f;font-size:2rem}
 body.page-pedido .brand b span{color:#efe8d8}
 body.page-pedido .brand small{color:#cfc7b4}
+.brand-home{text-decoration:none;color:inherit;display:block}
+.brand-home:hover b,.brand-home:focus-visible b{text-decoration:underline;text-underline-offset:4px}
 body.page-pedido .checkout-card{background:#ffffff08;border:1px solid #d3b97f66;outline:1px solid #d3b97f33;outline-offset:-10px;border-radius:2px;box-shadow:none;color:#efe8d8}
 body.page-pedido .checkout-card label{font-weight:400}
 body.page-pedido .checkout-card input[type=text],body.page-pedido .checkout-card input[type=email],body.page-pedido .checkout-card input[type=tel],body.page-pedido .checkout-card select,body.page-pedido .checkout-card textarea{background:#fff;color:#151a2b;border:0}
@@ -208,4 +210,90 @@ body.page-pedido .checkout-card input:focus,body.page-pedido .checkout-card sele
 body.page-pedido .cta,body.page-pedido .btn{background:#d3b97f;border:2px solid #d3b97f;color:#10150f!important;border-radius:99px;font-family:'EB Garamond',Georgia,serif;font-weight:600;box-shadow:none}
 body.page-pedido .pix-codigo{color:#d3b97f}
 body.page-pedido #progress{background:#d3b97f}
+
+/* internas: mesmo design system da home (verde/dourado, Cormorant+EB Garamond) */
+body{background:#0d1a14;color:#efe8d8;font:19px/1.6 'EB Garamond',Georgia,serif}
+h1,h2,h3,.brand b,.price,.stat b,.pix-codigo{font-family:'Cormorant Garamond',Georgia,serif}
+h1,h2,h3{font-weight:300;letter-spacing:-.01em;color:#efe8d8}
+h1{font-size:clamp(2.7rem,7vw,4.6rem);line-height:1}
+h2{font-size:clamp(2.1rem,4.6vw,3.2rem)}
+a{color:#d3b97f}
+.lede{color:#e6ddc9}.note,.count{color:#cfc7b4}
+#progress{background:#d3b97f}
+header.site{background:#08100cee;border-bottom:1px solid #d3b97f40}
+.brand b{font-style:italic;font-weight:500;color:#d3b97f}
+.brand b span{color:#efe8d8}.brand small{color:#cfc7b4}
+header.site nav{border:1px solid #d3b97f40;border-radius:99px;background:#ffffff0a;padding:6px 14px}
+header.site nav a{color:#efe8d8;font-size:1rem}
+header.site nav a:hover{background:#ffffff14;color:#fff}
+header.site nav a.nav-cta{background:#d3b97f;color:#10150f;box-shadow:none;font-weight:600}
+.answer{background:#ffffff08;border:1px solid #d3b97f66;outline:1px solid #d3b97f33;outline-offset:-10px;border-radius:2px;box-shadow:none;color:#efe8d8;padding:30px clamp(22px,4vw,40px);max-width:none}
+.eyebrow{color:#d3b97f}
+.hero{background:radial-gradient(ellipse 45% 55% at 50% 0,#d3b97f38,transparent),radial-gradient(ellipse at 50% 60%,#1f4433,#08100c 75%);border:1px solid #d3b97f66;border-radius:2px}
+.hero:before{border-color:#d3b97f33;border-radius:2px}
+.cta,.btn.buy{background:#d3b97f;border:2px solid #d3b97f;color:#10150f!important;border-radius:99px;font-family:'EB Garamond',Georgia,serif;font-weight:600;box-shadow:none}
+.cta:hover{transform:translateY(-3px);box-shadow:none}
+.cta.gold{background:#d3b97f;color:#10150f!important}
+.cta.ghost{background:transparent;color:#d3b97f!important}
+.btn{background:transparent;border:1px solid #d3b97f66;color:#efe8d8;border-radius:99px;font-family:'EB Garamond',Georgia,serif}
+.btn:hover{border-color:#d3b97f}
+.badge{border-color:#d3b97f66;color:#d3b97f}
+.stat,.step{background:#ffffff08;border:1px solid #d3b97f40;border-radius:2px;box-shadow:none}
+.stat b{color:#d3b97f}.stat span{color:#cfc7b4}
+.step b.num{background:#d3b97f;color:#10150f}
+.toolbar{background:#08100cee;border:1px solid #d3b97f40;border-radius:2px;box-shadow:none}
+.search{background:#ffffff08;border:1px solid #d3b97f66}
+.search input{color:#efe8d8}.search input::placeholder{color:#cfc7b4}
+.chip{border:1px solid #8890b8;background:none;color:#efe8d8;font-weight:400}
+.chip:hover{border-color:#d3b97f}
+.chip.active{background:#b89a5e;color:#151a2b;border-color:#b89a5e}
+.card{background:#ffffff08;border:1px solid #d3b97f40;border-radius:2px;box-shadow:none}
+.card:hover{border-color:#d3b97f;box-shadow:none}
+.card>img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#f6f1e4}
+.card h3,.card p{padding-left:18px;padding-right:18px}
+.card-body p{color:#e6ddc9}
+.card-price{background:#d3b97f;color:#10150f}
+.compare{border:1px solid #d3b97f66;border-radius:2px}
+.compare-wrap{background:#ffffff08;border:1px solid #d3b97f40;border-radius:2px}
+.price-card{background:#efe8d8;color:#1c1a14;border:0;border-radius:2px;outline:1px solid #b89a5e;outline-offset:-10px;box-shadow:none}
+.price-card h3{color:#1c1a14}.price{color:#5e1a22}
+.price-card.featured{background:#efe8d8;color:#1c1a14;outline:3px double #5e1a22}
+.price-card.featured .price{color:#5e1a22}
+.pop{background:#5e1a22;color:#efe8d8}
+.price-card .note{color:#6f6050}
+.tabela-precos td:nth-child(2){white-space:nowrap;font-weight:700;color:#d3b97f}
+table{background:#ffffff08;border:1px solid #d3b97f40;border-radius:2px;box-shadow:none;color:#efe8d8}
+th,td{border-bottom:1px solid #d3b97f33}
+th{background:#08100c;color:#d3b97f;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.15rem}
+details.faq-item{background:#ffffff08;border:1px solid #d3b97f40;border-radius:2px}
+details.faq-item[open]{border-color:#d3b97f;box-shadow:none}
+summary{font-weight:600}
+summary:after{background:#ffffff14;color:#d3b97f}
+details[open] summary:after{background:#d3b97f;color:#10150f}
+details.faq-item p{color:#e6ddc9}
+.cta-band{background:radial-gradient(ellipse at 50% 0,#1f4433,#08100c 78%);border:1px solid #d3b97f66;border-radius:2px;box-shadow:none}
+.cta-band p{color:#e6ddc9}
+.empty{background:#ffffff08;border:1px dashed #d3b97f66;border-radius:2px}
+dialog#preview{background:#0d1a14;color:#efe8d8;border:1px solid #d3b97f66;border-radius:2px}
+dialog#preview::backdrop{background:rgba(4,8,6,.78)}
+.modal-body h2{color:#efe8d8}
+.toggle{background:#ffffff14}.toggle button{color:#efe8d8;font-family:'EB Garamond',Georgia,serif}
+.toggle button.active{background:#d3b97f;color:#10150f}
+.close{background:#d3b97f;color:#10150f}
+footer.site{background:#08100c;border-top:1px solid #d3b97f40;color:#cfc7b4}
+footer.site a{color:#d3b97f}
+.sticky-cta{background:#08100cee;border:1px solid #d3b97f66;color:#efe8d8}
+.sticky-cta span{color:#cfc7b4}
+/* objetos: grade de peças */
+.objetos-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin:28px 0}
+.objeto-card{background:#fff;border:1px solid #b89a5e;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px;text-align:center;color:#1c1a14}
+.objeto-card img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#f6f1e4}
+.objeto-card h3{margin:4px 0 0;color:#151a2b;font:600 1.35rem 'Cormorant Garamond',Georgia,serif}
+.objeto-card p{margin:0;color:#4c4436;font-size:.98rem}
+.objeto-card b{font:700 1.2rem 'EB Garamond',Georgia,serif;color:#5e1a22}
+.objeto-card .cta{margin-top:auto;padding:11px 18px;justify-content:center}
+.reveal{opacity:1;transform:none}
+header.site nav a{padding:6px 8px;font-size:.93rem;white-space:nowrap}
+.brand b{font-size:1.3rem}.brand{gap:12px}
+@media(max-width:620px){header.site nav{border:0;background:none;padding:0}header.site nav a{white-space:normal}}
 

@@ -85,7 +85,7 @@ function initPedido(){
   return {pacote:p,
    nome:$('#c-nome').value.trim(),email:$('#c-email').value.trim(),whats:$('#c-whats').value.trim(),
    a:$('#c-a').value.trim(),b:$('#c-b').value.trim(),cor:$('#c-cor').value,lema:$('#c-lema')?$('#c-lema').value.trim().slice(0,42):'',
-   obs:$('#c-obs')?$('#c-obs').value.trim():''};
+   };
  }
  function validar(r){
   if(r.a.length>30||r.b.length>30)return 'Sobrenome com mais de 30 caracteres: abrevie para caber no pedido — nada foi cortado automaticamente.';
@@ -131,9 +131,9 @@ function initPedido(){
    tipo_envio:tipo,codigo_pedido:pedido.codigo,txid_pix:pedido.txid,
    nome:r.nome,email:r.email,whatsapp:r.whats,
    sobrenome_1:r.a,sobrenome_2:r.b||'(um sobrenome só)',cor:r.cor,lema_bordao:r.lema||'(usar sugestão do gerador)',
-   tipo:'pedido',produto:r.pacote.nome,quantidade:'1',status:pago?'aguardando confirmacao do pagamento':'aguardando pagamento',mensagem:'Brasao '+r.a+(r.b?' + '+r.b:'')+' · '+r.cor+(r.obs?' · '+r.obs:''),pacote:r.pacote.nome,valor:r.pacote.valor,valor_rotulo:r.pacote.rotulo,valor_numerico:r.pacote.valor,ja_paguei:pago?'sim':'nao',
+   tipo:'pedido',produto:r.pacote.nome,quantidade:'1',status:pago?'aguardando confirmacao do pagamento':'aguardando pagamento',mensagem:'Brasao '+r.a+(r.b?' + '+r.b:'')+' · '+r.cor,pacote:r.pacote.nome,valor:r.pacote.valor,valor_rotulo:r.pacote.rotulo,valor_numerico:r.pacote.valor,ja_paguei:pago?'sim':'nao',
    pagamento_declarado:pago?'Cliente declara já ter pago':'Aguardando pagamento',
-   observacoes:r.obs||'-',pix_copia_e_cola:payload
+pix_copia_e_cola:payload
   };
  }
  async function enviar(tipo){
