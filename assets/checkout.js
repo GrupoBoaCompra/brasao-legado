@@ -8,9 +8,9 @@ const PIX_CHAVE='brasao.legado@proton.me';
 const OPERACAO='brasao.legado@proton.me';
 const SHEETS_ENDPOINT='https://script.google.com/macros/s/AKfycbwbvIABg6265NL6MD_kOlerRkUJu_2BadEYbyLCnd7ga7lp55qyKpfKLYEScsHJCl4h/exec';
 const PACOTES={
- essencial:{nome:'Essencial PB',valor:'49.90',rotulo:'R$ 49,90'},
- familia:{nome:'Família Colorido',valor:'89.90',rotulo:'R$ 89,90'},
- legado:{nome:'Legado',valor:'149.90',rotulo:'R$ 149,90'},
+ essencial:{cartao:'https://checkout2.c6pay.com.br/payment-v2/01MACFYXZVPW8ZTKKJSGKQ0NQW',nome:'Essencial PB',valor:'49.90',rotulo:'R$ 49,90'},
+ familia:{cartao:'https://checkout2.c6pay.com.br/payment-v2/01MACFZPG7JDGJEMG87SS9SPKP',nome:'Família Colorido',valor:'89.90',rotulo:'R$ 89,90'},
+ legado:{cartao:'https://checkout2.c6pay.com.br/payment-v2/01MACG00FCNQCWNX4GNX58NGQ1',nome:'Legado',valor:'149.90',rotulo:'R$ 149,90'},
  elite:{nome:'Elite Familiar (manual)',valor:'67.00',rotulo:'R$ 67,00'},
  'elite-pb':{nome:'Bundle Elite + Brasão PB',valor:'97.00',rotulo:'R$ 97,00'},
  'elite-cor':{nome:'Bundle Elite + Brasão Cor',valor:'137.00',rotulo:'R$ 137,00'},
@@ -110,6 +110,10 @@ function initPedido(){
   return {r,payload};
  }
  $('#c-gerar').addEventListener('click',gerar);
+ const btnCartao=$('#c-cartao');
+ function atualizarCartao(){const p=PACOTES[pacoteEl.value];if(btnCartao){btnCartao.hidden=!p.cartao;if(p.cartao){btnCartao.href=p.cartao;btnCartao.textContent='Pagar no cartão — '+p.rotulo}}}
+ if(btnCartao)btnCartao.addEventListener('click',e=>{const g=gerar();if(!g){e.preventDefault();return}const campos=camposEnvio('pedido');if(campos){campos.forma_pagamento='cartao_c6';enviarPlanilha(campos).catch(()=>{})}status.textContent='Abrindo pagamento no cartão do pedido '+pedido.codigo+'. Depois de pagar, volte e clique em Enviar comprovante.';status.className='checkout-status ok'});
+ atualizarCartao();
  $('#pix-copiar').addEventListener('click',async()=>{
   const campoEl=$('#pix-copia');campoEl.select();
   try{await navigator.clipboard.writeText(campoEl.value);status.textContent='Pix copia-e-cola copiado.'}
@@ -158,7 +162,7 @@ function initPedido(){
   const corpo=Object.entries(campos).filter(([k])=>!k.startsWith('_')).map(([k,v])=>k+': '+v).join('\n');
   mail.href=mailtoFallback(campos._subject,corpo);
  });
- pacoteEl.addEventListener('change',()=>{pedido=null;pixBox.hidden=true});
+ pacoteEl.addEventListener('change',()=>{pedido=null;pixBox.hidden=true;atualizarCartao()});
  let voltaLema=0;
  const sugLema=()=>{if(window.BrasaoGerador&&$('#c-lema-sugestao')){$('#c-lema-sugestao').textContent=BrasaoGerador.sugerirLema($('#c-a').value.trim(),$('#c-b').value.trim(),voltaLema);$('#c-lema-contador').textContent=$('#c-lema').value.length+'/42'}};
  ['#c-a','#c-b'].forEach(id=>$(id).addEventListener('input',()=>{voltaLema=0;sugLema()}));
