@@ -14,15 +14,13 @@
 
 ## Páginas
 - [Início](https://grupoboacompra.github.io/brasao-legado/): visão geral, pacotes, sobrenomes e combinações.
-- [Preços e pacotes](https://grupoboacompra.github.io/brasao-legado/precos.html): quanto custa, Pix, bundles e objetos.
+- [Preços completos](https://grupoboacompra.github.io/brasao-legado/#precos): pacotes, bundles e peças na home.
 - [Comparativo PB x cor x Legado](https://grupoboacompra.github.io/brasao-legado/comparativo.html): qual pacote escolher.
 - [Como funciona](https://grupoboacompra.github.io/brasao-legado/como-funciona.html): briefing, pagamento integral no Pix e envio imediato após a confirmação.
 - [Significado dos símbolos](https://grupoboacompra.github.io/brasao-legado/significado-dos-simbolos.html): árvore, farol, chave, forja, cores e quartelado.
-- [Sobrenomes](https://grupoboacompra.github.io/brasao-legado/sobrenomes/): exemplos para Silva, Santos, Oliveira, Souza, Costa, Pereira, Almeida, Ferreira, Rodrigues e Gomes.
-- [Combinações](https://grupoboacompra.github.io/brasao-legado/combinacoes/): 12 pares de sobrenomes em quartelado.
-- [Pedido direto](https://grupoboacompra.github.io/brasao-legado/pedido.html): formulário (nome, e-mail, WhatsApp, sobrenomes, cor, pacote), código do pedido e Pix BR Code com QR Code e copia-e-cola gerados no site; envio do pedido gravado direto na planilha da operação (Google Sheets).
-- [Faça sua peça](https://grupoboacompra.github.io/brasao-legado/pecas.html): gere o brasão (sobrenomes + cor), veja aplicado em quadro, tapete, polo, banner, carimbo, broche, patch e camiseta e envie o pedido direto pelo formulário. Peça com preço fechado (R$ 49,90–R$ 299,90, arte/fretes à parte); Pix integral da arte + peça + frete confirmado; arte final direto ao fornecedor/gráfica (YouDraw, Printi ou especialista), que produz e envia direto ao cliente, sem estoque; prazo confirmado antes do Pix.
-- [Objetos](https://grupoboacompra.github.io/brasao-legado/objetos.html): banner, polo, carimbo, broche, patch, tapete e quadro.
+- [Galeria do Ateliê](https://grupoboacompra.github.io/brasao-legado/galeria.html): sobrenomes (Silva, Santos, Oliveira, Souza, Costa, Pereira, Almeida, Ferreira, Rodrigues e Gomes) e 12 combinações quarteladas juntos.
+- [Quero meu Brasão](https://grupoboacompra.github.io/brasao-legado/pedido.html): formulário (nome, e-mail, WhatsApp, sobrenomes, cor, pacote), código do pedido e Pix BR Code com QR Code e copia-e-cola gerados no site; envio do pedido gravado direto na planilha da operação (Google Sheets).
+- [Vista seu brasão](https://grupoboacompra.github.io/brasao-legado/pecas.html): gere o brasão (sobrenomes + cor), veja aplicado em quadro, tapete, polo, banner, carimbo, broche, patch e camiseta e envie o Quero meu Brasão pelo formulário. Peça com preço fechado (R$ 49,90–R$ 299,90, arte/fretes à parte); Pix integral da arte + peça + frete confirmado; arte final direto ao fornecedor/gráfica (YouDraw, Printi ou especialista), que produz e envia direto ao cliente, sem estoque; prazo confirmado antes do Pix.
 - [Elite Familiar](https://grupoboacompra.github.io/brasao-legado/elite-familiar.html): manual e bundles.
 - [Perguntas e respostas](https://grupoboacompra.github.io/brasao-legado/faq.html): respostas diretas.
 
