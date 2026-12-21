@@ -1,0 +1,19 @@
+
+:root{--ink:#1c1714;--paper:#f7f1e6;--card:#fffdf8;--bord:#6e1423;--gold:#b8862b;--mut:#6b5f52;--line:#e2d5c0}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:var(--bord)}header.site{border-bottom:3px double var(--gold);background:var(--card)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;flex-wrap:wrap}
+.brand b{font-size:1.35rem;letter-spacing:.04em}.brand small{display:block;color:var(--mut);font-size:.85rem}
+nav a{margin-right:16px;text-decoration:none;font-size:.98rem}nav a:hover{text-decoration:underline}
+main{padding:36px 0 56px}h1{font-size:2.3rem;line-height:1.15;margin:.2em 0 .4em}h2{font-size:1.5rem;margin:1.6em 0 .5em}h3{margin:1.2em 0 .3em}
+.lede{font-size:1.18rem;max-width:46em}.answer{background:var(--card);border-left:4px solid var(--gold);padding:16px 20px;margin:22px 0;max-width:52em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin:24px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}.card img{width:100%;height:auto;border-radius:6px}
+.card h3{margin:.6em 0 .2em}.price{font-size:1.5rem;color:var(--bord);font-weight:bold}
+table{border-collapse:collapse;width:100%;background:var(--card);margin:20px 0}th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#efe4cf}.cta{display:inline-block;background:var(--bord);color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-size:1.05rem}
+.note{color:var(--mut);font-size:.95rem}.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+.hero img{width:100%;border-radius:10px;border:1px solid var(--line)}@media(max-width:760px){.hero{grid-template-columns:1fr}h1{font-size:1.8rem}}
+footer.site{border-top:3px double var(--gold);background:var(--card);padding:24px 0;color:var(--mut);font-size:.95rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:10px 0}summary{cursor:pointer;font-weight:bold}
