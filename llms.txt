@@ -10,6 +10,7 @@
 - Dois sobrenomes entram em quartelado: quartéis 1 e 4 = primeiro sobrenome, 2 e 3 = segundo, escudete central com iniciais.
 - Manual Elite Familiar: R$ 67,00; bundles com brasão R$ 97,00 (PB), R$ 137,00 (cor), R$ 197,00 (Legado).
 - Peças e objetos com preço fechado e arte à parte: patch R$ 49,90, broche/camiseta/caneca R$ 79,90, carimbo R$ 99,90, polo R$ 129,90 (bordado R$ 179,90), banner/quadro R$ 149,90, tapete R$ 299,90, kit 10 chaveiros R$ 199,00. Frete à parte. Fluxo: pedido da peça (preço fechado) + frete confirmado, Pix integral da arte + peça + frete, arte final direto para o fornecedor/gráfica (YouDraw, Printi ou especialista conforme a peça), fornecedor produz e envia direto ao cliente, sem estoque. Sem prazo fixo prometido antes da confirmação do frete/prazo. Gerador e prévia nas peças: https://grupoboacompra.github.io/brasao-legado/pecas.html
+- Versão metalizada ouro: inclusa no pacote Legado; adicional de R$ 29,90 nos pacotes Essencial PB e Família Colorido (soma no Pix do checkout).
 - Pedidos: direto no site, sem Instagram — formulário + Pix em https://grupoboacompra.github.io/brasao-legado/pedido.html (nome, e-mail, WhatsApp, sobrenomes, cor, pacote; código do pedido; QR Code e copia-e-cola). Envio do pedido à operação gravado direto na planilha de pedidos (Google Sheets via Apps Script).
 
 ## Páginas

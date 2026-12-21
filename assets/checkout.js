@@ -64,6 +64,8 @@ async function enviarPlanilha(campos){
 function mailtoFallback(assunto,corpo){
  return 'mailto:'+OPERACAO+'?subject='+encodeURIComponent(assunto)+'&body='+encodeURIComponent(corpo);
 }
+const METALIZADO={valor:29.90,rotulo:'R$ 29,90'};
+const fmtBR=v=>'R$ '+v.toFixed(2).replace('.',',');
 const $=s=>document.querySelector(s);
 const params=new URLSearchParams(location.search);
 
@@ -80,9 +82,19 @@ function initPedido(){
   status.textContent='Pedido '+params.get('enviado')+' enviado para a operação. Guarde esse código: ele identifica seu Pix e seu brasão.';
   status.className='checkout-status ok';
  }
+ function metalizadoEstado(){
+  const incluso=['legado','elite-legado'].includes(pacoteEl.value);
+  const disponivel=!incluso&&pacoteEl.value!=='elite';
+  const marcado=disponivel&&!!($('#c-metalizado')&&$('#c-metalizado').checked);
+  return {incluso,disponivel,marcado,valor:marcado?METALIZADO.valor:0};
+ }
  function resumo(){
-  const p=PACOTES[pacoteEl.value];
-  return {pacote:p,
+  const base=PACOTES[pacoteEl.value],met=metalizadoEstado();
+  const total=parseFloat(base.valor)+met.valor;
+  const p=Object.assign({},base,{valor:total.toFixed(2),rotulo:fmtBR(total),
+   nome:base.nome+(met.marcado?' + metalizado ouro':met.incluso?' (metalizado incluso)':''),
+   cartao:met.marcado?null:base.cartao,metalizado:met,valor_base:base.valor});
+  return {pacote:p,metalizado:met,
    nome:$('#c-nome').value.trim(),email:$('#c-email').value.trim(),whats:$('#c-whats').value.trim(),cep:(()=>{const d=($('#c-cep')||{value:''}).value.replace(/\D/g,'');return d.length===8?d.slice(0,5)+'-'+d.slice(5):($('#c-cep')||{value:''}).value.trim()})(),cep_entrega:(()=>{const d=($('#c-cep')||{value:''}).value.replace(/\D/g,'');return d.length===8?d.slice(0,5)+'-'+d.slice(5):''})(),entregavel_fisico:pacoteEl.value==='familia'?'poster A3 impresso incluso, frete a parte':pacoteEl.value==='legado'||pacoteEl.value==='elite-legado'?'quadro A3 com moldura incluso, frete a parte':pacoteEl.value==='elite-cor'?'poster A3 impresso incluso, frete a parte':'digital',
    a:$('#c-a').value.trim(),b:$('#c-b').value.trim(),cor:$('#c-cor').value,lema:$('#c-lema')?$('#c-lema').value.trim().slice(0,42):'',
    };
@@ -115,7 +127,7 @@ function initPedido(){
  }
  $('#c-gerar').addEventListener('click',gerar);
  const btnCartao=$('#c-cartao');
- function atualizarCartao(){const p=PACOTES[pacoteEl.value];if(btnCartao){btnCartao.hidden=!p.cartao;if(p.cartao){btnCartao.href=p.cartao;btnCartao.textContent='Pagar no cartão — '+p.rotulo}}}
+ function atualizarCartao(){const p=resumo().pacote;if(btnCartao){btnCartao.hidden=!p.cartao;if(p.cartao){btnCartao.href=p.cartao;btnCartao.textContent='Pagar no cartão — '+p.rotulo}}}
  if(btnCartao)btnCartao.addEventListener('click',e=>{const g=gerar();if(!g){e.preventDefault();return}const campos=camposEnvio('pedido');if(campos){campos.forma_pagamento='cartao_c6';enviarPlanilha(campos).catch(()=>{})}status.textContent='Abrindo pagamento no cartão do pedido '+pedido.codigo+'. Depois de pagar, volte e clique em Enviar comprovante.';status.className='checkout-status ok'});
  atualizarCartao();
  $('#pix-copiar').addEventListener('click',async()=>{
@@ -135,6 +147,7 @@ function initPedido(){
    tipo_envio:tipo,codigo_pedido:pedido.codigo,txid_pix:pedido.txid,
    nome:r.nome,email:r.email,whatsapp:r.whats,
    sobrenome_1:r.a,sobrenome_2:r.b||'(um sobrenome só)',cor:r.cor,lema_bordao:r.lema||'(usar sugestão do gerador)',
+   adicional_metalizado:r.metalizado.incluso?'incluso no Legado':r.metalizado.marcado?'sim (+ R$ 29,90)':'nao',valor_adicional_metalizado:r.metalizado.valor.toFixed(2),valor_pacote_base:r.pacote.valor_base,
    tipo:'pedido',produto:r.pacote.nome,quantidade:'1',status:pago?'aguardando confirmacao do pagamento':'aguardando pagamento',mensagem:'Brasao '+r.a+(r.b?' + '+r.b:'')+' · '+r.cor,pacote:r.pacote.nome,valor:r.pacote.valor,valor_rotulo:r.pacote.rotulo,valor_numerico:r.pacote.valor,ja_paguei:pago?'sim':'nao',
    pagamento_declarado:pago?'Cliente declara já ter pago':'Aguardando pagamento',
 pix_copia_e_cola:payload
@@ -166,7 +179,24 @@ pix_copia_e_cola:payload
   const corpo=Object.entries(campos).filter(([k])=>!k.startsWith('_')).map(([k,v])=>k+': '+v).join('\n');
   mail.href=mailtoFallback(campos._subject,corpo);
  });
- pacoteEl.addEventListener('change',()=>{pedido=null;pixBox.hidden=true;atualizarCartao()});
+ function sincronizarMetalizado(){
+  const met=metalizadoEstado(),cb=$('#c-metalizado'),nota=$('#c-metalizado-nota');
+  if(cb){cb.disabled=!met.disponivel;if(met.incluso)cb.checked=true;if(!met.disponivel&&!met.incluso)cb.checked=false}
+  if(nota)nota.textContent=met.incluso?'(inclusa neste pacote)':met.disponivel?'(inclusa no Legado)':'(sem brasão neste pacote)';
+  pedido=null;pixBox.hidden=true;atualizarCartao();
+ }
+ pacoteEl.addEventListener('change',sincronizarMetalizado);
+ if($('#c-metalizado'))$('#c-metalizado').addEventListener('change',()=>{
+  if($('#c-metalizado').checked&&$('#c-cor'))$('#c-cor').value='Metalizado ouro';
+  pedido=null;pixBox.hidden=true;atualizarCartao();
+ });
+ if($('#c-cor'))$('#c-cor').addEventListener('change',()=>{
+  const met=metalizadoEstado();
+  if($('#c-cor').value==='Metalizado ouro'&&met.disponivel&&$('#c-metalizado'))$('#c-metalizado').checked=true;
+  pedido=null;pixBox.hidden=true;atualizarCartao();
+ });
+ if(params.get('metalizado')==='1'&&$('#c-metalizado'))$('#c-metalizado').checked=true;
+ sincronizarMetalizado();
  let voltaLema=0;
  const sugLema=()=>{if(window.BrasaoGerador&&$('#c-lema-sugestao')){$('#c-lema-sugestao').textContent=BrasaoGerador.sugerirLema($('#c-a').value.trim(),$('#c-b').value.trim(),voltaLema);$('#c-lema-contador').textContent=$('#c-lema').value.length+'/42'}};
  ['#c-a','#c-b'].forEach(id=>$(id).addEventListener('input',()=>{voltaLema=0;sugLema()}));
@@ -226,5 +256,5 @@ function initCotacaoPeca(){
 }
 
 document.addEventListener('DOMContentLoaded',()=>{initPedido();initCotacaoPeca()});
-window.BrasaoCheckout={PACOTES,pixPayload,crc16,qrSvg,codigoPedido,SHEETS_ENDPOINT};
+window.BrasaoCheckout={PACOTES,METALIZADO,pixPayload,crc16,qrSvg,codigoPedido,SHEETS_ENDPOINT};
 })();

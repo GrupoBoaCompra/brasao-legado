@@ -9,6 +9,7 @@ const PALETAS=[
  {nome:'Verde inglês',p:'#14382a',s:'#5e1a22',ouro:'#c9a45c',claro:'#f1e7d0',escuro:'#0c2118'},
  {nome:'Azul marinho',p:'#142447',s:'#5e1a22',ouro:'#c9a45c',claro:'#f1e7d0',escuro:'#0b1428'},
  {nome:'Ébano',p:'#1d1915',s:'#4a2027',ouro:'#c9a45c',claro:'#efe6d2',escuro:'#100d0a'},
+ {nome:'Metalizado ouro',p:'#8a6d2f',s:'#2a2113',ouro:'#e8c877',claro:'#fff3d6',escuro:'#171106',metalizado:true},
  {nome:'Preto e branco',p:'#161616',s:'#f4f1e8',ouro:'#3a3a3a',claro:'#f4f1e8',escuro:'#000000',pb:true}
 ];
 const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z ]/g,'').trim();
