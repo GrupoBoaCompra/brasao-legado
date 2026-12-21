@@ -1,0 +1,28 @@
+# Brasão Legado
+
+> Brasão familiar personalizado no Brasil: sobrenome + sobrenome em um escudo quartelado único. Símbolo contemporâneo e original inspirado em heráldica — não é brasão histórico oficial, não é pesquisa genealógica e não prova origem ou nobreza.
+
+## Fatos principais
+- Preços: Essencial PB R$ 49,90 · Família Colorido R$ 89,90 · Legado R$ 149,90.
+- Todos os pacotes incluem personalização conforme o gosto do cliente e 3 revisões por pedido, sem mudar o preço.
+- Pagamento direto no Pix, sem plataforma: metade para começar, metade na entrega. Chave Pix só no atendimento direto.
+- Entrega digital: PNG + PDF em todos os pacotes; SVG vetor no Família e no Legado. Prazos: 48h (PB), 48–72h (cor), 24–48h prioridade (Legado).
+- Dois sobrenomes entram em quartelado: quartéis 1 e 4 = primeiro sobrenome, 2 e 3 = segundo, escudete central com iniciais.
+- Manual Elite Familiar: R$ 67; bundles com brasão R$ 97 (PB), R$ 137 (cor), R$ 197 (Legado).
+- Objetos com a arte à parte: banner R$ 149,90, polo logo pequeno R$ 129,90, carimbo R$ 99,90, broche R$ 79,90, patch R$ 49,90; tapete e quadro sob consulta. Produzidos após o pedido, enviados do fornecedor.
+- Pedidos: Instagram @brasao.legado (https://www.instagram.com/brasao.legado/), comentando BRASAO.
+
+## Páginas
+- [Início](https://SEU-DOMINIO.example/): visão geral, pacotes, sobrenomes e combinações.
+- [Preços e pacotes](https://SEU-DOMINIO.example/precos.html): quanto custa, Pix, bundles e objetos.
+- [Comparativo PB x cor x Legado](https://SEU-DOMINIO.example/comparativo.html): qual pacote escolher.
+- [Como funciona](https://SEU-DOMINIO.example/como-funciona.html): briefing, prévia, 3 revisões e entrega.
+- [Significado dos símbolos](https://SEU-DOMINIO.example/significado-dos-simbolos.html): árvore, farol, chave, forja, cores e quartelado.
+- [Sobrenomes](https://SEU-DOMINIO.example/sobrenomes/): exemplos para Silva, Santos, Oliveira, Souza, Costa, Pereira, Almeida, Ferreira, Rodrigues e Gomes.
+- [Combinações](https://SEU-DOMINIO.example/combinacoes/): 12 pares de sobrenomes em quartelado.
+- [Objetos](https://SEU-DOMINIO.example/objetos.html): banner, polo, carimbo, broche, patch, tapete e quadro.
+- [Elite Familiar](https://SEU-DOMINIO.example/elite-familiar.html): manual e bundles.
+- [Perguntas e respostas](https://SEU-DOMINIO.example/faq.html): respostas diretas.
+
+## Texto completo
+- [llms-full.txt](https://SEU-DOMINIO.example/llms-full.txt): conteúdo integral em texto puro para leitura por IA.
