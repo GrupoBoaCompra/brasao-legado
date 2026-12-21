@@ -9,7 +9,7 @@
 - Entrega digital com envio imediato após a confirmação do pagamento integral no Pix: PNG + PDF em todos os pacotes; SVG vetor no Família e no Legado.
 - Dois sobrenomes entram em quartelado: quartéis 1 e 4 = primeiro sobrenome, 2 e 3 = segundo, escudete central com iniciais.
 - Manual Elite Familiar: R$ 67; bundles com brasão R$ 97 (PB), R$ 137 (cor), R$ 197 (Legado).
-- Peças e objetos com a arte à parte — preço a consultar, sem preço fechado: banner, polo com logo pequeno, carimbo, broche, patch, tapete e quadro. Valor passado no atendimento; produzidos após o pedido, enviados do fornecedor.
+- Peças e objetos com a arte à parte — preço a consultar, sem preço fechado: quadro, tapete, polo, banner, carimbo, broche, patch e camiseta. Fluxo: cotação da peça + frete, Pix integral da arte + peça cotada, arte final direto para o fornecedor/gráfica (YouDraw, Printi ou especialista conforme a peça), fornecedor produz e envia direto ao cliente, sem estoque. Sem prazo fixo prometido antes da cotação. Gerador e prévia nas peças: https://grupoboacompra.github.io/brasao-legado/pecas.html
 - Pedidos: Instagram @brasao.legado (https://www.instagram.com/brasao.legado/), comentando BRASAO.
 
 ## Páginas
@@ -20,6 +20,7 @@
 - [Significado dos símbolos](https://grupoboacompra.github.io/brasao-legado/significado-dos-simbolos.html): árvore, farol, chave, forja, cores e quartelado.
 - [Sobrenomes](https://grupoboacompra.github.io/brasao-legado/sobrenomes/): exemplos para Silva, Santos, Oliveira, Souza, Costa, Pereira, Almeida, Ferreira, Rodrigues e Gomes.
 - [Combinações](https://grupoboacompra.github.io/brasao-legado/combinacoes/): 12 pares de sobrenomes em quartelado.
+- [Faça sua peça](https://grupoboacompra.github.io/brasao-legado/pecas.html): gere o brasão (sobrenomes + cor), veja aplicado em quadro, tapete, polo, banner, carimbo, broche, patch e camiseta e copie o pedido. Peça com preço a consultar; Pix integral da arte + peça cotada; arte final direto ao fornecedor/gráfica (YouDraw, Printi ou especialista), que produz e envia direto ao cliente, sem estoque; prazo confirmado na cotação.
 - [Objetos](https://grupoboacompra.github.io/brasao-legado/objetos.html): banner, polo, carimbo, broche, patch, tapete e quadro.
 - [Elite Familiar](https://grupoboacompra.github.io/brasao-legado/elite-familiar.html): manual e bundles.
 - [Perguntas e respostas](https://grupoboacompra.github.io/brasao-legado/faq.html): respostas diretas.
