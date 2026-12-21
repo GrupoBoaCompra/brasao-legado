@@ -56,9 +56,6 @@
    <p id="p-significado" style="text-align:center"></p>
   </div>
  </div>
- <h2>Veja em todas as peças</h2>
- <p>Mesmo brasão, dez destinos. Clica numa peça para ver grande. Polo, carimbo, broche e patch usam versão simplificada do escudo na arte final; quadro, tapete, banner e camiseta levam a arte completa.</p>
- <div class="pecas-grade" id="p-grade"></div>
  <h2>Como a peça chega até você</h2>
  <ol>
   <li><strong>Você monta aqui:</strong> sobrenomes + cor + peça e envia o Quero meu Brasão pelo formulário do site, com nome, e-mail e WhatsApp.</li>
@@ -94,9 +91,7 @@
    const a=$p('#p-a').value.trim(),b=$p('#p-b').value.trim();
    pAtual=BrasaoGerador.gerar(a,b,pCor,$p('#p-lema').value);$p('#p-lema-sugestao').textContent=BrasaoGerador.sugerirLema(a,b,pVoltaLema);$p('#p-lema-contador').textContent=$p('#p-lema').value.length+'/42';
    $p('#p-palco').innerHTML=mockHTML(pPeca,pAtual.svg);
-   $p('#p-grade').innerHTML=PECAS.map(([k,n,v])=>'<button type="button" data-peca="'+k+'" aria-pressed="'+(k===pPeca)+'"><span class="mini">'+mockHTML(k,pAtual.svg)+'</span>'+n+'<br><small>'+precoBR(v)+' · arte e frete à parte</small></button>').join('');
    $p('#p-significado').textContent=(!a&&!b?'Exemplo — digite os sobrenomes da sua família. ':'')+(a||'Primeiro sobrenome')+': '+pAtual.simboloA+' · '+(b||a||'segundo sobrenome')+': '+pAtual.simboloB+' · lema “'+pAtual.lema.toLowerCase()+'”';
-   document.querySelectorAll('#p-grade [data-peca]').forEach(el=>el.onclick=()=>{pPeca=el.dataset.peca;pChips();pDesenha();$p('#p-palco').scrollIntoView({behavior:'smooth',block:'center'})});
  }
  function pChips(){
    $p('#p-cores').innerHTML=BrasaoGerador.PALETAS.map((p,i)=>'<button type="button" aria-pressed="'+(i===pCor)+'" data-cor="'+i+'">'+p.nome+'</button>').join('');

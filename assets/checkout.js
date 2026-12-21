@@ -83,11 +83,15 @@ function initPedido(){
  function resumo(){
   const p=PACOTES[pacoteEl.value];
   return {pacote:p,
-   nome:$('#c-nome').value.trim(),email:$('#c-email').value.trim(),whats:$('#c-whats').value.trim(),cidade_uf:($('#c-cidade')||{}).value?$('#c-cidade').value.trim():'',entregavel_fisico:pacoteEl.value==='familia'?'poster A3 impresso incluso, frete a parte':pacoteEl.value==='legado'||pacoteEl.value==='elite-legado'?'quadro A3 com moldura incluso, frete a parte':pacoteEl.value==='elite-cor'?'poster A3 impresso incluso, frete a parte':'digital',
+   nome:$('#c-nome').value.trim(),email:$('#c-email').value.trim(),whats:$('#c-whats').value.trim(),cep:(()=>{const d=($('#c-cep')||{value:''}).value.replace(/\D/g,'');return d.length===8?d.slice(0,5)+'-'+d.slice(5):($('#c-cep')||{value:''}).value.trim()})(),cep_entrega:(()=>{const d=($('#c-cep')||{value:''}).value.replace(/\D/g,'');return d.length===8?d.slice(0,5)+'-'+d.slice(5):''})(),entregavel_fisico:pacoteEl.value==='familia'?'poster A3 impresso incluso, frete a parte':pacoteEl.value==='legado'||pacoteEl.value==='elite-legado'?'quadro A3 com moldura incluso, frete a parte':pacoteEl.value==='elite-cor'?'poster A3 impresso incluso, frete a parte':'digital',
    a:$('#c-a').value.trim(),b:$('#c-b').value.trim(),cor:$('#c-cor').value,lema:$('#c-lema')?$('#c-lema').value.trim().slice(0,42):'',
    };
  }
+ const cepPedidoEl=$('#c-cep');
+ if(cepPedidoEl)cepPedidoEl.addEventListener('input',()=>{const d=cepPedidoEl.value.replace(/\D/g,'').slice(0,8);cepPedidoEl.value=d.length>5?d.slice(0,5)+'-'+d.slice(5):d;cepPedidoEl.removeAttribute('aria-invalid')});
  function validar(r){
+  const fisico=['familia','legado','elite-cor','elite-legado'].includes(pacoteEl.value);
+  if((fisico||r.cep)&&r.cep.replace(/\D/g,'').length!==8){if(cepPedidoEl){cepPedidoEl.setAttribute('aria-invalid','true');cepPedidoEl.focus()}return 'Informe um CEP válido com 8 números para calcular o frete do físico.'}
   if(r.a.length>30||r.b.length>30)return 'Sobrenome com mais de 30 caracteres: abrevie para caber no pedido — nada foi cortado automaticamente.';
   if(!r.nome||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(r.email)||r.whats.replace(/\D/g,'').length<10||!r.a)
    return 'Preencha nome, e-mail válido, WhatsApp com DDD e pelo menos o primeiro sobrenome.';
