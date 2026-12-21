@@ -13,16 +13,16 @@
 - Pedidos: Instagram @brasao.legado (https://www.instagram.com/brasao.legado/), comentando BRASAO.
 
 ## Páginas
-- [Início](https://SEU-DOMINIO.example/): visão geral, pacotes, sobrenomes e combinações.
-- [Preços e pacotes](https://SEU-DOMINIO.example/precos.html): quanto custa, Pix, bundles e objetos.
-- [Comparativo PB x cor x Legado](https://SEU-DOMINIO.example/comparativo.html): qual pacote escolher.
-- [Como funciona](https://SEU-DOMINIO.example/como-funciona.html): briefing, prévia, 3 revisões e entrega.
-- [Significado dos símbolos](https://SEU-DOMINIO.example/significado-dos-simbolos.html): árvore, farol, chave, forja, cores e quartelado.
-- [Sobrenomes](https://SEU-DOMINIO.example/sobrenomes/): exemplos para Silva, Santos, Oliveira, Souza, Costa, Pereira, Almeida, Ferreira, Rodrigues e Gomes.
-- [Combinações](https://SEU-DOMINIO.example/combinacoes/): 12 pares de sobrenomes em quartelado.
-- [Objetos](https://SEU-DOMINIO.example/objetos.html): banner, polo, carimbo, broche, patch, tapete e quadro.
-- [Elite Familiar](https://SEU-DOMINIO.example/elite-familiar.html): manual e bundles.
-- [Perguntas e respostas](https://SEU-DOMINIO.example/faq.html): respostas diretas.
+- [Início](https://grupoboacompra.github.io/brasao-legado/): visão geral, pacotes, sobrenomes e combinações.
+- [Preços e pacotes](https://grupoboacompra.github.io/brasao-legado/precos.html): quanto custa, Pix, bundles e objetos.
+- [Comparativo PB x cor x Legado](https://grupoboacompra.github.io/brasao-legado/comparativo.html): qual pacote escolher.
+- [Como funciona](https://grupoboacompra.github.io/brasao-legado/como-funciona.html): briefing, prévia, 3 revisões e entrega.
+- [Significado dos símbolos](https://grupoboacompra.github.io/brasao-legado/significado-dos-simbolos.html): árvore, farol, chave, forja, cores e quartelado.
+- [Sobrenomes](https://grupoboacompra.github.io/brasao-legado/sobrenomes/): exemplos para Silva, Santos, Oliveira, Souza, Costa, Pereira, Almeida, Ferreira, Rodrigues e Gomes.
+- [Combinações](https://grupoboacompra.github.io/brasao-legado/combinacoes/): 12 pares de sobrenomes em quartelado.
+- [Objetos](https://grupoboacompra.github.io/brasao-legado/objetos.html): banner, polo, carimbo, broche, patch, tapete e quadro.
+- [Elite Familiar](https://grupoboacompra.github.io/brasao-legado/elite-familiar.html): manual e bundles.
+- [Perguntas e respostas](https://grupoboacompra.github.io/brasao-legado/faq.html): respostas diretas.
 
 ## Texto completo
-- [llms-full.txt](https://SEU-DOMINIO.example/llms-full.txt): conteúdo integral em texto puro para leitura por IA.
+- [llms-full.txt](https://grupoboacompra.github.io/brasao-legado/llms-full.txt): conteúdo integral em texto puro para leitura por IA.

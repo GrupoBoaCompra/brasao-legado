@@ -13,30 +13,30 @@ ELITE FAMILIAR E OBJETOS
 Manual Elite Familiar (12 páginas): R$ 67; bundles R$ 97 (PB), R$ 137 (cor), R$ 197 (Legado). Objetos com arte à parte: Banner 60×90 cm R$ 149,90, Polo com logo pequeno no peito R$ 129,90, Carimbo de madeira R$ 99,90, Broche/pin R$ 79,90, Patch bordado R$ 49,90, Tapete e quadro sob consulta. Produzidos após o pedido, enviados direto do fornecedor.
 
 SOBRENOMES (exemplos originais personalizáveis)
-- Silva: árvore da floresta com raízes = origem, gerações e crescimento. Cores: verde (vida e renovação), bordô (coragem) e ouro (valor do nome). Lema: Raiz • Honra • Futuro. Página: https://SEU-DOMINIO.example/sobrenomes/silva.html
-- Santos: pomba, chama e livro aberto = paz, fé, presença e transmissão aos filhos. Cores: azul (lealdade) e bordô (sacrifício e honra). Lema: Fé • Casa • Legado. Página: https://SEU-DOMINIO.example/sobrenomes/santos.html
-- Oliveira: oliveira com frutos e raízes = paz, perseverança e colheita. Cores: verde (esperança) e azul (lealdade). Lema: Paz • Raiz • Fruto. Página: https://SEU-DOMINIO.example/sobrenomes/oliveira.html
-- Souza: ponte sobre o rio com sol nascente = travessia, construção, caminho e novo ciclo. Cores: azul-petróleo (profundidade e calma). Lema: Caminho • Força • Casa. Página: https://SEU-DOMINIO.example/sobrenomes/souza.html
-- Costa: farol, âncora e ondas = direção, vigilância, firmeza e desafios vencidos. Cores: azul (lealdade) e bordô (coragem). Lema: Porto • Honra • Futuro. Página: https://SEU-DOMINIO.example/sobrenomes/costa.html
-- Pereira: pereira frutífera com raízes = trabalho que dá fruto e origem firme. Cores: verde (crescimento) e bordô (honra). Lema: Fruto • Raiz • Honra. Página: https://SEU-DOMINIO.example/sobrenomes/pereira.html
-- Almeida: ramo de amendoeira e chave = florescer, sustento, casa e responsabilidade. Cores: azul (lealdade) e roxo (dignidade). Lema: Casa • Fé • Legado. Página: https://SEU-DOMINIO.example/sobrenomes/almeida.html
-- Ferreira: bigorna, martelo e chama da forja = trabalho, construção e transformação. Cores: preto (firmeza), bordô (coragem) e ouro (valor). Lema: Trabalho • Força • Honra. Página: https://SEU-DOMINIO.example/sobrenomes/ferreira.html
-- Rodrigues: roda, torre e chave = caminho, movimento, proteção e permanência. Cores: azul (lealdade) e bordô (coragem). Lema: Caminho • Casa • Futuro. Página: https://SEU-DOMINIO.example/sobrenomes/rodrigues.html
-- Gomes: telhado, árvore e estrelas = abrigo, autoridade do lar, gerações e direção. Cores: verde (vida) e azul (lealdade). Lema: Casa • Raiz • Legado. Página: https://SEU-DOMINIO.example/sobrenomes/gomes.html
+- Silva: árvore da floresta com raízes = origem, gerações e crescimento. Cores: verde (vida e renovação), bordô (coragem) e ouro (valor do nome). Lema: Raiz • Honra • Futuro. Página: https://grupoboacompra.github.io/brasao-legado/sobrenomes/silva.html
+- Santos: pomba, chama e livro aberto = paz, fé, presença e transmissão aos filhos. Cores: azul (lealdade) e bordô (sacrifício e honra). Lema: Fé • Casa • Legado. Página: https://grupoboacompra.github.io/brasao-legado/sobrenomes/santos.html
+- Oliveira: oliveira com frutos e raízes = paz, perseverança e colheita. Cores: verde (esperança) e azul (lealdade). Lema: Paz • Raiz • Fruto. Página: https://grupoboacompra.github.io/brasao-legado/sobrenomes/oliveira.html
+- Souza: ponte sobre o rio com sol nascente = travessia, construção, caminho e novo ciclo. Cores: azul-petróleo (profundidade e calma). Lema: Caminho • Força • Casa. Página: https://grupoboacompra.github.io/brasao-legado/sobrenomes/souza.html
+- Costa: farol, âncora e ondas = direção, vigilância, firmeza e desafios vencidos. Cores: azul (lealdade) e bordô (coragem). Lema: Porto • Honra • Futuro. Página: https://grupoboacompra.github.io/brasao-legado/sobrenomes/costa.html
+- Pereira: pereira frutífera com raízes = trabalho que dá fruto e origem firme. Cores: verde (crescimento) e bordô (honra). Lema: Fruto • Raiz • Honra. Página: https://grupoboacompra.github.io/brasao-legado/sobrenomes/pereira.html
+- Almeida: ramo de amendoeira e chave = florescer, sustento, casa e responsabilidade. Cores: azul (lealdade) e roxo (dignidade). Lema: Casa • Fé • Legado. Página: https://grupoboacompra.github.io/brasao-legado/sobrenomes/almeida.html
+- Ferreira: bigorna, martelo e chama da forja = trabalho, construção e transformação. Cores: preto (firmeza), bordô (coragem) e ouro (valor). Lema: Trabalho • Força • Honra. Página: https://grupoboacompra.github.io/brasao-legado/sobrenomes/ferreira.html
+- Rodrigues: roda, torre e chave = caminho, movimento, proteção e permanência. Cores: azul (lealdade) e bordô (coragem). Lema: Caminho • Casa • Futuro. Página: https://grupoboacompra.github.io/brasao-legado/sobrenomes/rodrigues.html
+- Gomes: telhado, árvore e estrelas = abrigo, autoridade do lar, gerações e direção. Cores: verde (vida) e azul (lealdade). Lema: Casa • Raiz • Legado. Página: https://grupoboacompra.github.io/brasao-legado/sobrenomes/gomes.html
 
 COMBINAÇÕES QUARTELADO
-- Silva + Santos: árvore/raízes + pomba, chama e livro = raiz e gerações de um lado; fé e palavra do outro. Lema: Raiz • Fé • Legado. Página: https://SEU-DOMINIO.example/combinacoes/silva-santos.html
-- Silva + Oliveira: árvore + oliveira com frutos = origem firme que vira paz e colheita. Lema: Raiz • Paz • Legado. Página: https://SEU-DOMINIO.example/combinacoes/silva-oliveira.html
-- Santos + Souza: pomba/chama + ponte, rio e sol = fé que atravessa e abre novo ciclo. Lema: Fé • Caminho • Legado. Página: https://SEU-DOMINIO.example/combinacoes/santos-souza.html
-- Oliveira + Costa: oliveira + farol e âncora = paz com direção e porto firme. Lema: Paz • Porto • Legado. Página: https://SEU-DOMINIO.example/combinacoes/oliveira-costa.html
-- Pereira + Almeida: pereira frutífera + ramo e chave = trabalho que dá fruto dentro de casa. Lema: Fruto • Casa • Legado. Página: https://SEU-DOMINIO.example/combinacoes/pereira-almeida.html
-- Ferreira + Rodrigues: bigorna/forja + roda, torre e chave = trabalho que constrói e protege. Lema: Trabalho • Caminho • Legado. Página: https://SEU-DOMINIO.example/combinacoes/ferreira-rodrigues.html
-- Gomes + Silva: telhado/árvore + árvore e raízes = abrigo por cima, origem por baixo. Lema: Casa • Raiz • Legado. Página: https://SEU-DOMINIO.example/combinacoes/gomes-silva.html
-- Costa + Ferreira: farol/âncora + bigorna e forja = direção firme com mão no trabalho. Lema: Porto • Trabalho • Legado. Página: https://SEU-DOMINIO.example/combinacoes/costa-ferreira.html
-- Souza + Pereira: ponte/sol + pereira frutífera = caminho aberto que rende fruto. Lema: Caminho • Fruto • Legado. Página: https://SEU-DOMINIO.example/combinacoes/souza-pereira.html
-- Almeida + Gomes: ramo/chave + telhado e árvore = casa dos dois lados do escudo. Lema: Casa • Casa • Legado. Página: https://SEU-DOMINIO.example/combinacoes/almeida-gomes.html
-- Rodrigues + Santos: roda/torre + pomba e chama = proteção da casa guiada pela fé. Lema: Caminho • Fé • Legado. Página: https://SEU-DOMINIO.example/combinacoes/rodrigues-santos.html
-- Oliveira + Ferreira: oliveira + bigorna e forja = paz de quem trabalha e colhe. Lema: Paz • Trabalho • Legado. Página: https://SEU-DOMINIO.example/combinacoes/oliveira-ferreira.html
+- Silva + Santos: árvore/raízes + pomba, chama e livro = raiz e gerações de um lado; fé e palavra do outro. Lema: Raiz • Fé • Legado. Página: https://grupoboacompra.github.io/brasao-legado/combinacoes/silva-santos.html
+- Silva + Oliveira: árvore + oliveira com frutos = origem firme que vira paz e colheita. Lema: Raiz • Paz • Legado. Página: https://grupoboacompra.github.io/brasao-legado/combinacoes/silva-oliveira.html
+- Santos + Souza: pomba/chama + ponte, rio e sol = fé que atravessa e abre novo ciclo. Lema: Fé • Caminho • Legado. Página: https://grupoboacompra.github.io/brasao-legado/combinacoes/santos-souza.html
+- Oliveira + Costa: oliveira + farol e âncora = paz com direção e porto firme. Lema: Paz • Porto • Legado. Página: https://grupoboacompra.github.io/brasao-legado/combinacoes/oliveira-costa.html
+- Pereira + Almeida: pereira frutífera + ramo e chave = trabalho que dá fruto dentro de casa. Lema: Fruto • Casa • Legado. Página: https://grupoboacompra.github.io/brasao-legado/combinacoes/pereira-almeida.html
+- Ferreira + Rodrigues: bigorna/forja + roda, torre e chave = trabalho que constrói e protege. Lema: Trabalho • Caminho • Legado. Página: https://grupoboacompra.github.io/brasao-legado/combinacoes/ferreira-rodrigues.html
+- Gomes + Silva: telhado/árvore + árvore e raízes = abrigo por cima, origem por baixo. Lema: Casa • Raiz • Legado. Página: https://grupoboacompra.github.io/brasao-legado/combinacoes/gomes-silva.html
+- Costa + Ferreira: farol/âncora + bigorna e forja = direção firme com mão no trabalho. Lema: Porto • Trabalho • Legado. Página: https://grupoboacompra.github.io/brasao-legado/combinacoes/costa-ferreira.html
+- Souza + Pereira: ponte/sol + pereira frutífera = caminho aberto que rende fruto. Lema: Caminho • Fruto • Legado. Página: https://grupoboacompra.github.io/brasao-legado/combinacoes/souza-pereira.html
+- Almeida + Gomes: ramo/chave + telhado e árvore = casa dos dois lados do escudo. Lema: Casa • Casa • Legado. Página: https://grupoboacompra.github.io/brasao-legado/combinacoes/almeida-gomes.html
+- Rodrigues + Santos: roda/torre + pomba e chama = proteção da casa guiada pela fé. Lema: Caminho • Fé • Legado. Página: https://grupoboacompra.github.io/brasao-legado/combinacoes/rodrigues-santos.html
+- Oliveira + Ferreira: oliveira + bigorna e forja = paz de quem trabalha e colhe. Lema: Paz • Trabalho • Legado. Página: https://grupoboacompra.github.io/brasao-legado/combinacoes/oliveira-ferreira.html
 
 PERGUNTAS E RESPOSTAS
 P: Quanto custa um brasão familiar personalizado?

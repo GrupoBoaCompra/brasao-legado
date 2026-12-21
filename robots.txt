@@ -32,4 +32,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://SEU-DOMINIO.example/sitemap.xml
+Sitemap: https://grupoboacompra.github.io/brasao-legado/sitemap.xml
