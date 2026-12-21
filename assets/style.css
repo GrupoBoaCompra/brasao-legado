@@ -170,3 +170,24 @@ body.page-pecas .sticky-cta{background:#08100cee;border:1px solid #d3b97f66;colo
 body.page-pecas .sticky-cta span{color:#cfc7b4}
 body.page-pecas #progress{background:#d3b97f}
 @media(max-width:620px){body.page-pecas header.site nav{border:0;background:none;padding:0}body.page-pecas .cta{padding:12px 18px}}
+
+/* checkout direto + cotação */
+.checkout-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start;margin:26px 0}
+.checkout-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:0 10px 28px rgba(46,29,10,.08)}
+.checkout-card label{display:block;font-weight:800;margin:14px 0 4px}
+.checkout-card input[type=text],.checkout-card input[type=email],.checkout-card input[type=tel],.checkout-card select,.checkout-card textarea{width:100%;padding:13px 16px;border:2px solid var(--line);border-radius:12px;font:inherit;background:#fff;color:var(--ink)}
+.checkout-card input:focus,.checkout-card select:focus,.checkout-card textarea:focus{outline:3px solid #c2943a66;border-color:var(--gold)}
+.checkout-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.checkout-status{border-radius:12px;padding:13px 16px;margin:16px 0;display:none}
+.checkout-status.ok{display:block;background:#e9f4e4;border:1px solid #9db98d;color:#2d4a22}
+.checkout-status.erro{display:block;background:#fbe7e7;border:1px solid #d99;color:#6d1420}
+#pix-box{text-align:center}
+#pix-qr{width:min(300px,80vw);margin:14px auto;background:#fff;padding:12px;border:1px solid var(--line);border-radius:16px}
+#pix-qr svg{width:100%;height:auto;display:block}
+#pix-copia{width:100%;min-height:86px;padding:12px;border:2px dashed var(--gold);border-radius:12px;font:600 .82rem ui-monospace,monospace;background:#fffdf7;color:var(--ink);word-break:break-all}
+.pix-codigo{font:700 1.25rem Georgia,serif;color:var(--bord)}
+.checkout-acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.checkout-acoes .cta{justify-content:center}
+body.page-pecas .checkout-contato label{font-weight:400;margin:16px 0 2px}
+body.page-pecas .checkout-contato input{width:100%;padding:12px 16px;margin:4px 0 12px;background:#fff;color:#151a2b;border:0;border-radius:12px;font:inherit}
+@media(max-width:900px){.checkout-grid{grid-template-columns:1fr}.checkout-2{grid-template-columns:1fr}}
