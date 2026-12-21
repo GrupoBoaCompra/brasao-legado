@@ -12,6 +12,13 @@ const PALETAS=[
  {nome:'Preto e branco',p:'#161616',s:'#f4f1e8',ouro:'#3a3a3a',claro:'#f4f1e8',escuro:'#000000',pb:true}
 ];
 const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z ]/g,'').trim();
+const PARTICULAS=new Set(['de','da','do','das','dos','e','del','della','delle','di','du','des','la','le','les','lo','van','von','der','den','ten','ter','vanden','vander','bin','ibn','al','el']);
+function inicial(nome){
+  const partes=norm(nome).split(/\s+/).filter(Boolean);
+  const principal=partes.find(parte=>!PARTICULAS.has(parte))||partes[0]||'';
+  return (principal[0]||'').toUpperCase();
+}
+function iniciais(a,b){return inicial(a)+(norm(a)!==norm(b)?inicial(b):'')}
 function hash(s){let h=2166136261;for(const c of norm(s)||'familia'){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
 function rng(seed){let a=seed>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -35,7 +42,7 @@ function limparLema(s){return String(s||'').replace(/[<>"'\\]/g,'').replace(/\s+
 function sugerirLema(a,b,volta){
   const A=(a||'').trim()||'Silva',B=(b||'').trim()||A;
   const vA=SIMBOLOS[simboloDe(A)].valor,vB=SIMBOLOS[simboloDe(B,simboloDe(A))].valor;
-  const ini=((A[0]||'')+(B!==A?(B[0]||''):'' )).toUpperCase();
+  const ini=iniciais(A,B);
   const modelos=[
     vA+' • '+vB+' • LEGADO','RAIZ • '+vA+' • FUTURO',vA+', '+vB+' E FAMÍLIA',
     'CASA DE '+vA+' E '+vB,'FÉ • '+vA+' • LEGADO',vA+' QUE VIRA LEGADO',
@@ -102,7 +109,7 @@ function gerar(a,b,corIdx,lemaCustom){
   const kA=simboloDe(A),kB=simboloDe(B,kA);
   const seed=hash(A+' '+B),r=rng(seed);
   const lema=limparLema(lemaCustom)||sugerirLema(A,B,0);
-  const ini=((A[0]||'')+(B!==A?(B[0]||''):'' )).toUpperCase();
+  const ini=iniciais(A,B);
   const ouro=pal.ouro,claro=pal.claro;
   let speck='';for(let i=0;i<260;i++){speck+=`<circle cx="${(90+r()*460).toFixed(0)}" cy="${(30+r()*690).toFixed(0)}" r="${(r()*1.7+.4).toFixed(1)}" fill="#000" opacity="${(r()*.16).toFixed(2)}"/>`}
   let hatch='';for(let x=-420;x<460;x+=13)hatch+=`<path d="M${x} 640 L${x+430} 180" stroke="#000" stroke-width="1.1" opacity=".13"/>`;
@@ -111,17 +118,19 @@ function gerar(a,b,corIdx,lemaCustom){
   const espacoLema=lema.length<=24?1.8:lema.length<=32?1.2:.6;
   const larguraLema=lema.length*(fonteLema*.60+espacoLema);
   const ajusteLema=larguraLema>356?' textLength="356" lengthAdjust="spacingAndGlyphs"':'';
-  const idLema='lema-curva-'+(++seqGerador);
+  const seq=++seqGerador;
+  const idLema='lema-curva-'+seq;
+  const idEscudo='escudo-clip-'+seq;
   const svg=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 760" role="img" aria-label="Brasão gerado para ${esc(A)} e ${esc(B)}">
   <defs>
-   <clipPath id="escudo-clip"><path d="M150 196 H490 V400 C490 512 424 584 320 624 C216 584 150 512 150 400Z"/></clipPath>
+   <clipPath id="${idEscudo}"><path d="M150 196 H490 V400 C490 512 424 584 320 624 C216 584 150 512 150 400Z"/></clipPath>
    <linearGradient id="brilho" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".20"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".24"/></linearGradient>
    <pattern id="pontos" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2.2" fill="#000" opacity=".14"/><circle cx="19" cy="19" r="2.2" fill="#fff" opacity=".10"/></pattern>
    <path id="${idLema}" d="M132 674 C210 648 430 648 508 674" fill="none"/>
   </defs>
   ${lambrequim(pal,-1)}${lambrequim(pal,1)}
   ${pluma(pal,seed)}${elmo(pal)}
-  <g clip-path="url(#escudo-clip)">
+  <g clip-path="url(#${idEscudo})">
    <rect x="150" y="196" width="170" height="214" fill="${pal.p}"/>
    <rect x="320" y="196" width="170" height="214" fill="${pal.pb?'#f4f1e8':pal.s}"/>
    <rect x="150" y="410" width="170" height="230" fill="${pal.pb?'#f4f1e8':pal.s}"/>
@@ -147,10 +156,16 @@ function gerar(a,b,corIdx,lemaCustom){
    <path d="M118 648 L82 632 L96 674 L82 716 L118 700 M522 648 L558 632 L544 674 L558 716 L522 700" fill="${pal.pb?'#333':pal.s}" stroke="${ouro}" stroke-width="3.4"/>
    <text font-family="Georgia,'Times New Roman',serif" font-size="${fonteLema}" font-weight="700" letter-spacing="${espacoLema}" fill="${pal.pb?'#f4f1e8':claro}"><textPath href="#${idLema}" xlink:href="#${idLema}" startOffset="50%" text-anchor="middle"${ajusteLema}>${esc(lema)}</textPath></text>
   </g>
-  <text x="320" y="444" text-anchor="middle" transform="rotate(-18 320 444)" font-family="Georgia,'Times New Roman',serif" font-size="58" font-weight="700" letter-spacing="10" fill="#ffffff" stroke="#000000" stroke-width="1" opacity=".13" pointer-events="none">PRÉVIA</text>
+  <g clip-path="url(#${idEscudo})" pointer-events="none" font-family="Georgia,'Times New Roman',serif" font-size="48" font-weight="700" letter-spacing="7" fill="#ffffff" stroke="#000000" stroke-width="1.6" paint-order="stroke" opacity=".38">
+   <g transform="rotate(-24 320 410)" text-anchor="middle">
+    <text x="320" y="282">PRÉVIA • PRÉVIA</text>
+    <text x="320" y="410">PRÉVIA • PRÉVIA</text>
+    <text x="320" y="538">PRÉVIA • PRÉVIA</text>
+   </g>
+  </g>
   ${speck}
  </svg>`;
   return {svg,simboloA:SIMBOLOS[kA].nome,simboloB:SIMBOLOS[kB].nome,significadoA:SIMBOLOS[kA].sig,significadoB:SIMBOLOS[kB].sig,lema,cor:pal.nome,pb:!!pal.pb};
 }
-window.BrasaoGerador={PALETAS,SIMBOLOS,gerar,simboloDe,sugerirLema,limparLema,LEMA_MAX,norm};
+window.BrasaoGerador={PALETAS,SIMBOLOS,gerar,simboloDe,sugerirLema,limparLema,LEMA_MAX,norm,inicial,iniciais};
 })();
