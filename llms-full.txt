@@ -6,8 +6,8 @@ Brasão familiar personalizado: sobrenome + sobrenome em escudo quartelado únic
 
 PACOTES
 - Essencial PB: R$ 49,90. 1 brasão em gravura preto e branco, PNG de alta resolução + PDF, envio imediato após a confirmação do pagamento integral no Pix.
-- Família Colorido: R$ 89,90. 1 brasão colorido + versão preto e branco, PNG + SVG vetor + PDF, envio imediato após a confirmação do pagamento integral no Pix.
-- Legado: R$ 149,90. 1 brasão completo PB + cor, tudo do Família + PDF de quadro A3 + folha de significado dos símbolos + arquivo para camiseta, envio imediato após a confirmação do pagamento integral no Pix.
+- Família Colorido: R$ 89,90. 1 brasão colorido + versão preto e branco, PNG + SVG vetor + PDF, pôster A3 impresso incluso (frete calculado à parte), envio digital imediato após a confirmação do pagamento integral no Pix.
+- Legado: R$ 149,90. 1 brasão completo PB + cor, tudo do Família + quadro A3 com moldura incluso (frete calculado à parte) + folha de significado dos símbolos + arquivo para camiseta, envio digital imediato após a confirmação do pagamento integral no Pix.
 
 ELITE FAMILIAR E OBJETOS
 Manual Elite Familiar (12 páginas): R$ 67,00; bundles R$ 97,00 (PB), R$ 137,00 (cor), R$ 197,00 (Legado). Peças e objetos com preço fechado e arte/fretes à parte: Banner 60×90 cm R$ 149,90, Polo com logo pequeno no peito R$ 129,90 (bordado R$ 179,90), Carimbo de madeira R$ 99,90, Broche/pin R$ 79,90, Patch bordado R$ 49,90, Tapete R$ 299,90, Quadro R$ 149,90, Camiseta R$ 79,90, Caneca R$ 79,90, Chaveiro acrílico (kit 10) R$ 199,00. Fluxo da peça: pedido, frete confirmado, Pix integral da arte + peça + frete, arte final direto ao fornecedor/gráfica (YouDraw, Printi ou especialista), fornecedor produz e envia direto ao cliente, sem estoque, sem prazo fixo antes da confirmação do frete/prazo. Página: {BASE_URL}/pecas.html
@@ -52,10 +52,10 @@ P: Posso juntar dois sobrenomes no mesmo brasão?
 R: Sim. Na heráldica isso se chama quartelado: os quartéis 1 e 4 trazem o primeiro sobrenome, os quartéis 2 e 3 o segundo, com um escudete central com as iniciais do casal ou da família. Qualquer par de sobrenomes pode ser combinado.
 
 P: Qual a diferença entre preto e branco e colorido?
-R: A versão preto e branco (R$ 49,90) é a gravura de entrada, é 1 brasão em PNG + PDF. A colorida (R$ 89,90) é 1 brasão colorido + a versão preto e branco, com arquivo vetorial SVG. O Legado (R$ 149,90) é 1 brasão completo PB + cor, com PDF de quadro A3, folha de significado e arquivo para camiseta. Paga um, leva um brasão.
+R: A versão preto e branco (R$ 49,90) é a gravura de entrada, é 1 brasão em PNG + PDF. A colorida (R$ 89,90) é 1 brasão colorido + a versão preto e branco, com arquivo vetorial SVG e pôster A3 impresso incluso (frete calculado à parte). O Legado (R$ 149,90) é 1 brasão completo PB + cor, com quadro A3 emoldurado incluso (frete à parte), folha de significado e arquivo para camiseta. Paga um, leva um brasão.
 
 P: O que eu recebo na entrega?
-R: Você recebe a arte digital pronta para quadro, camiseta, convite e presente: PNG de alta resolução e PDF em todos os pacotes; SVG vetor editável nos pacotes Família e Legado. Objetos físicos (tapete, polo, quadro, banner, carimbo, broche, patch, camiseta, caneca, chaveiro) são produzidos depois do pedido, sem estoque, com a arte à parte.
+R: Você recebe a arte digital: PNG de alta resolução e PDF em todos os pacotes; SVG vetor editável nos pacotes Família e Legado, com envio digital imediato após a confirmação. O Família inclui pôster A3 impresso e o Legado inclui quadro A3 com moldura — arte inclusa, frete calculado pela cidade/UF e cobrado à parte antes da produção/envio físico. Outras peças são à parte.
 
 P: Quando recebo o brasão?
 R: O envio é imediato após a confirmação do pagamento integral no Pix, em todos os pacotes.

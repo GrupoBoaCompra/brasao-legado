@@ -83,7 +83,7 @@ function initPedido(){
  function resumo(){
   const p=PACOTES[pacoteEl.value];
   return {pacote:p,
-   nome:$('#c-nome').value.trim(),email:$('#c-email').value.trim(),whats:$('#c-whats').value.trim(),
+   nome:$('#c-nome').value.trim(),email:$('#c-email').value.trim(),whats:$('#c-whats').value.trim(),cidade_uf:($('#c-cidade')||{}).value?$('#c-cidade').value.trim():'',entregavel_fisico:pacoteEl.value==='familia'?'poster A3 impresso incluso, frete a parte':pacoteEl.value==='legado'||pacoteEl.value==='elite-legado'?'quadro A3 com moldura incluso, frete a parte':pacoteEl.value==='elite-cor'?'poster A3 impresso incluso, frete a parte':'digital',
    a:$('#c-a').value.trim(),b:$('#c-b').value.trim(),cor:$('#c-cor').value,lema:$('#c-lema')?$('#c-lema').value.trim().slice(0,42):'',
    };
  }

@@ -6,7 +6,7 @@
 - Preços: Essencial PB R$ 49,90 · Família Colorido R$ 89,90 · Legado R$ 149,90.
 - Todos os pacotes incluem personalização conforme o gosto do cliente. O pagamento é integral no Pix e o envio do brasão é imediato após a confirmação do pagamento.
 - Pagamento integral e direto no Pix, sem plataforma de checkout: o site gera o Pix BR Code (QR Code e copia-e-cola) no formulário de pedido.
-- Entrega digital com envio imediato após a confirmação do pagamento integral no Pix: PNG + PDF em todos os pacotes; SVG vetor no Família e no Legado.
+- Entrega digital imediata após confirmação: PNG + PDF em todos; SVG no Família/Legado. Família inclui pôster A3 impresso, Legado inclui quadro A3 com moldura — arte inclusa, frete calculado à parte antes da produção física.
 - Dois sobrenomes entram em quartelado: quartéis 1 e 4 = primeiro sobrenome, 2 e 3 = segundo, escudete central com iniciais.
 - Manual Elite Familiar: R$ 67,00; bundles com brasão R$ 97,00 (PB), R$ 137,00 (cor), R$ 197,00 (Legado).
 - Peças e objetos com preço fechado e arte à parte: patch R$ 49,90, broche/camiseta/caneca R$ 79,90, carimbo R$ 99,90, polo R$ 129,90 (bordado R$ 179,90), banner/quadro R$ 149,90, tapete R$ 299,90, kit 10 chaveiros R$ 199,00. Frete à parte. Fluxo: pedido da peça (preço fechado) + frete confirmado, Pix integral da arte + peça + frete, arte final direto para o fornecedor/gráfica (YouDraw, Printi ou especialista conforme a peça), fornecedor produz e envia direto ao cliente, sem estoque. Sem prazo fixo prometido antes da confirmação do frete/prazo. Gerador e prévia nas peças: https://grupoboacompra.github.io/brasao-legado/pecas.html
@@ -14,11 +14,10 @@
 
 ## Páginas
 - [Início](https://grupoboacompra.github.io/brasao-legado/): visão geral, pacotes, sobrenomes e combinações.
-- [Preços completos](https://grupoboacompra.github.io/brasao-legado/#precos): pacotes, bundles e peças na home.
+- [Pacotes](https://grupoboacompra.github.io/brasao-legado/#pacotes): pacotes e bundles na home.
 - [Comparativo PB x cor x Legado](https://grupoboacompra.github.io/brasao-legado/comparativo.html): qual pacote escolher.
 - [Como funciona](https://grupoboacompra.github.io/brasao-legado/como-funciona.html): briefing, pagamento integral no Pix e envio imediato após a confirmação.
 - [Significado dos símbolos](https://grupoboacompra.github.io/brasao-legado/significado-dos-simbolos.html): árvore, farol, chave, forja, cores e quartelado.
-- [Galeria do Ateliê](https://grupoboacompra.github.io/brasao-legado/galeria.html): sobrenomes (Silva, Santos, Oliveira, Souza, Costa, Pereira, Almeida, Ferreira, Rodrigues e Gomes) e 12 combinações quarteladas juntos.
 - [Quero meu Brasão](https://grupoboacompra.github.io/brasao-legado/pedido.html): formulário (nome, e-mail, WhatsApp, sobrenomes, cor, pacote), código do pedido e Pix BR Code com QR Code e copia-e-cola gerados no site; envio do pedido gravado direto na planilha da operação (Google Sheets).
 - [Vista seu brasão](https://grupoboacompra.github.io/brasao-legado/pecas.html): gere o brasão (sobrenomes + cor), veja aplicado em quadro, tapete, polo, banner, carimbo, broche, patch e camiseta e envie o Quero meu Brasão pelo formulário. Peça com preço fechado (R$ 49,90–R$ 299,90, arte/fretes à parte); Pix integral da arte + peça + frete confirmado; arte final direto ao fornecedor/gráfica (YouDraw, Printi ou especialista), que produz e envia direto ao cliente, sem estoque; prazo confirmado antes do Pix.
 - [Elite Familiar](https://grupoboacompra.github.io/brasao-legado/elite-familiar.html): manual e bundles.
