@@ -170,5 +170,34 @@ function gerar(a,b,corIdx,lemaCustom){
  </svg>`;
   return {svg,simboloA:SIMBOLOS[kA].nome,simboloB:SIMBOLOS[kB].nome,significadoA:SIMBOLOS[kA].sig,significadoB:SIMBOLOS[kB].sig,lema,cor:pal.nome,pb:!!pal.pb};
 }
-window.BrasaoGerador={PALETAS,SIMBOLOS,gerar,simboloDe,sugerirLema,limparLema,LEMA_MAX,norm,inicial,iniciais};
+const VARIANTES_MOCKUP={polo:'escudo',carimbo:'escudo',broche:'escudo',patch:'escudo',caneca:'escudo',chaveiro:'escudo'};
+const EXTRAS_MOCKUP={carimbo:['carimbo-2'],chaveiro:['chaveiro-2','chaveiro-3','chaveiro-4','chaveiro-5']};
+let urlsMockup=[],quadroMockup=0,svgMockupPendente='';
+function prepararMockups(root){
+  (root||document).querySelectorAll('[data-mockup]').forEach(el=>{
+    if(el.dataset.mockupPronto)return;el.dataset.mockupPronto='1';
+    const slug=el.dataset.mockup,variante=VARIANTES_MOCKUP[slug]||'completo';
+    [slug,...(EXTRAS_MOCKUP[slug]||[])].forEach(classe=>{
+      const camada=document.createElement('span');camada.className='brasao-live brasao-live--'+classe;camada.setAttribute('aria-hidden','true');
+      const img=document.createElement('img');img.alt='';img.draggable=false;img.dataset.brasaoVariante=variante;img.onload=()=>camada.classList.add('pronto');if(urlsMockup.length)img.src=variante==='escudo'?urlsMockup[1]:urlsMockup[0];camada.appendChild(img);el.appendChild(camada);
+    });
+  });
+}
+function mockupHTML(slug){
+  return '<div class="mockup-live mockup-palco" data-mockup="'+slug+'"><img src="assets/peca-'+slug+'.jpg" alt="Prévia do brasão gerado aplicado na peça escolhida"></div>';
+}
+function aplicarMockups(svg){
+  if(!svg||typeof document==='undefined')return;
+  svgMockupPendente=svg;prepararMockups(document);
+  if(quadroMockup)return;
+  quadroMockup=setTimeout(()=>{
+    quadroMockup=0;const atual=svgMockupPendente;
+    const escudo=atual.replace('viewBox="0 0 640 760"','viewBox="126 172 388 474"');
+    const novas=[atual,escudo].map(texto=>URL.createObjectURL(new Blob([texto],{type:'image/svg+xml;charset=utf-8'})));
+    document.querySelectorAll('img[data-brasao-variante]').forEach(img=>{img.src=img.dataset.brasaoVariante==='escudo'?novas[1]:novas[0]});
+    const antigas=urlsMockup;urlsMockup=novas;
+    if(antigas.length)setTimeout(()=>antigas.forEach(u=>URL.revokeObjectURL(u)),1200);
+  },0);
+}
+window.BrasaoGerador={PALETAS,SIMBOLOS,gerar,simboloDe,sugerirLema,limparLema,LEMA_MAX,norm,inicial,iniciais,aplicarMockups,prepararMockups,mockupHTML};
 })();

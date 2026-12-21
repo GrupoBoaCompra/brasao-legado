@@ -130,6 +130,53 @@ dialog#modal img{width:100%;max-height:68vh;object-fit:contain;padding:18px;back
 .plano.top:before{content:"MAIS PEDIDO";display:block;text-align:center;letter-spacing:.3em;font-size:.72rem;color:#d3b97f;margin-bottom:12px}
 .elite-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.elite-chips span{border:1px solid #d3b97f66;padding:10px 16px}.elite-chips b{color:#d3b97f}
 @media(max-width:700px){.plano.top{transform:none}.order-bump img{width:64px;height:64px}}
+
+/* mockups vivos: brasão gerado sobre a foto da peça */
+.mockup-live{position:relative;display:block;overflow:hidden;background:#111;isolation:isolate}
+.mockup-live>img{width:100%;height:100%;object-fit:cover;display:block}
+.peca-card .mockup-live,.objeto-card .mockup-live{width:100%;aspect-ratio:4/5;border-radius:10px;background:#f6f1e4}
+.mockup-palco{width:min(520px,100%);aspect-ratio:4/5;box-shadow:0 30px 60px #0009;border:1px solid #d3b97f66}
+.brasao-live{position:absolute;z-index:2;display:block;overflow:hidden;pointer-events:none;user-select:none;background:#171717;box-shadow:inset 0 0 24px #0008,0 2px 10px #0005;opacity:0;transition:opacity .18s}.brasao-live.pronto{opacity:1}
+.brasao-live img{width:100%;height:100%;aspect-ratio:auto!important;object-fit:contain;display:block;background:transparent!important;border-radius:0!important;opacity:.97;filter:saturate(.96) contrast(1.03);-webkit-user-drag:none}
+.brasao-live:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,#fff3,transparent 34%,#0004 78%),repeating-linear-gradient(0deg,#fff1 0 1px,transparent 1px 4px);mix-blend-mode:overlay;opacity:.55}
+.brasao-live--tapete{left:13%;top:18%;width:74%;height:58%;background:radial-gradient(ellipse at 50% 42%,#242424,#101010 78%);clip-path:polygon(7% 0,93% 0,100% 100%,0 100%);transform:perspective(620px) rotateX(17deg);transform-origin:50% 62%}
+.brasao-live--quadro{left:24%;top:9%;width:52%;height:60%;background:radial-gradient(ellipse at 50% 34%,#2b2118,#120d09 82%);transform:perspective(700px) rotateY(-2deg)}
+.brasao-live--polo{left:58%;top:17%;width:17%;height:19%;background:linear-gradient(100deg,#102040,#1a315f 55%,#0d1d3a);border-radius:42% 42% 46% 46%/8% 8% 12% 12%;transform:rotate(-1.5deg)}
+.brasao-live--banner{left:13.5%;top:4.5%;width:73%;height:86%;background:linear-gradient(100deg,#0b1420,#162235 52%,#0a111b);transform:perspective(760px) rotateY(-2.5deg)}
+.brasao-live--carimbo{left:55%;top:43%;width:39%;height:38%;background:#f5f0e6;clip-path:polygon(4% 0,96% 0,96% 48%,50% 100%,4% 48%);transform:rotate(7deg)}
+.brasao-live--carimbo img{filter:grayscale(1) contrast(1.28);mix-blend-mode:multiply;opacity:.92}
+.brasao-live--carimbo-2{left:22%;top:25%;width:29%;height:25%;background:#242522;transform:perspective(520px) rotateX(18deg) skewY(-7deg)}
+.brasao-live--carimbo-2 img{filter:grayscale(1) invert(.86) contrast(1.15);opacity:.72}
+.brasao-live--broche{left:7%;top:14.5%;width:86%;height:70%;border-radius:50%;background:radial-gradient(circle at 34% 28%,#e8cf92,#b89a5e 58%,#6f5320);box-shadow:inset 0 0 0 7px #8a6d2f,inset 0 0 34px #0009,0 18px 34px #0007}
+.brasao-live--patch{left:11%;top:22%;width:72%;height:60%;background:linear-gradient(145deg,#1d4a34,#102d20);clip-path:polygon(3% 0,97% 0,97% 48%,50% 100%,3% 48%);transform:rotate(-8deg)}
+.brasao-live--camiseta{left:28.5%;top:21%;width:43%;height:56%;background:linear-gradient(100deg,#100f0e,#211d19 52%,#0d0c0b);border-radius:46% 46% 48% 48%/7% 7% 10% 10%}
+.brasao-live--caneca{left:33.5%;top:30.5%;width:41%;height:53%;background:linear-gradient(90deg,#d8d2c7,#fffdf7 24%,#f4efe4 58%,#cfc7b8);border-radius:44% 44% 46% 46%/6% 6% 9% 9%;transform:perspective(620px) rotateY(-7deg)}
+.brasao-live--chaveiro{left:32%;top:56%;width:43%;height:42%;background:linear-gradient(145deg,#18251d,#0d1711);clip-path:polygon(3% 0,97% 0,97% 48%,50% 100%,3% 48%);transform:rotate(-7deg)}
+.brasao-live--chaveiro-2{left:69%;top:40%;width:32%;height:38%;background:linear-gradient(145deg,#18251d,#0d1711);clip-path:polygon(3% 0,97% 0,97% 48%,50% 100%,3% 48%);transform:rotate(8deg)}
+.brasao-live--chaveiro-3{left:64.5%;top:9.5%;width:32%;height:36%;background:linear-gradient(145deg,#18251d,#0d1711);clip-path:polygon(3% 0,97% 0,97% 48%,50% 100%,3% 48%);transform:rotate(7deg)}
+.brasao-live--chaveiro-4{left:17%;top:29%;width:38%;height:36%;background:linear-gradient(145deg,#18251d,#0d1711);clip-path:polygon(3% 0,97% 0,97% 48%,50% 100%,3% 48%);transform:rotate(-6deg)}
+.brasao-live--chaveiro-5{left:-2%;top:50%;width:38%;height:36%;background:linear-gradient(145deg,#18251d,#0d1711);clip-path:polygon(3% 0,97% 0,97% 48%,50% 100%,3% 48%);transform:rotate(6deg)}
+.brasao-live--tapete img{transform:scale(1.14)}
+.brasao-live--quadro img,.brasao-live--banner img,.brasao-live--camiseta img{transform:scale(1.24)}
+.order-bump .mockup-live{width:86px;height:86px;flex:none;border:1px solid #d3b97f}
+.order-bump .brasao-live--tapete{left:17%;top:15%;width:66%;height:58%}
+@media(max-width:700px){.brasao-live--chaveiro-4{left:17%;top:29%;width:38%;height:36%;background:linear-gradient(145deg,#18251d,#0d1711);clip-path:polygon(3% 0,97% 0,97% 48%,50% 100%,3% 48%);transform:rotate(-6deg)}
+.brasao-live--chaveiro-5{left:-2%;top:50%;width:38%;height:36%;background:linear-gradient(145deg,#18251d,#0d1711);clip-path:polygon(3% 0,97% 0,97% 48%,50% 100%,3% 48%);transform:rotate(6deg)}
+.brasao-live--tapete img{transform:scale(1.14)}
+.brasao-live--quadro img,.brasao-live--banner img,.brasao-live--camiseta img{transform:scale(1.24)}
+.order-bump .mockup-live{width:64px;height:64px}}
+
+/* nav pílula compacta + PB/cor lado a lado */
+.pb-cor{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start;max-width:560px;margin:0 auto}
+.pb-cor figure{margin:0;min-width:0}
+.pb-cor img{width:100%;aspect-ratio:4/5;object-fit:contain;display:block;padding:14px;background:radial-gradient(ellipse at 50% 36%,#2c2318,#130e09 80%);border:1px solid #b89a5e}
+.pb-cor figcaption{text-align:center;margin-top:8px;font-weight:600;color:#efe8d8}
+@media(max-width:700px){
+ nav,header.site nav,body.page-pecas header.site nav{width:100%;max-width:calc(100vw - 28px);margin-inline:auto;padding:6px 7px;gap:0 5px;border:1px solid #d3b97f40;border-radius:24px;background:#ffffff0a;justify-content:center;flex-wrap:wrap}
+ nav a,header.site nav a,body.page-pecas header.site nav a{padding:3px 2px;font-size:.8rem;line-height:1.15;white-space:nowrap}
+ .brand{gap:8px}.pb-cor{gap:10px}.pb-cor img{padding:8px}
+}
+@media(max-width:380px){nav a,header.site nav a,body.page-pecas header.site nav a{font-size:.74rem;padding-inline:1px}nav,header.site nav,body.page-pecas header.site nav{gap-inline:4px;padding-inline:5px}}
 </style>
 </head>
 <body>
@@ -159,7 +206,7 @@ dialog#modal img{width:100%;max-height:68vh;object-fit:contain;padding:18px;back
       <button class="btn btn-compra" id="pedir" type="button">Quero meu Brasão — formulário + Pix</button>
     </div>
     <p id="aviso" role="status"></p>
-    <a class="order-bump" href="#pecas"><img src="assets/peca-tapete.jpg" alt="Brasão aplicado em tapete"><span><b>Vista seu brasão já</b><small>Tapete, polo, quadro e mais — veja aplicado nas peças logo abaixo, preços fechados.</small></span><strong>Ver peças ↓</strong></a>
+    <a class="order-bump" href="#pecas"><span class="mockup-live" data-mockup="tapete"><img src="assets/peca-tapete.jpg" alt="Brasão aplicado em tapete"></span><span><b>Vista seu brasão já</b><small>Tapete, polo, quadro e mais — veja aplicado nas peças logo abaixo, preços fechados.</small></span><strong>Ver peças ↓</strong></a>
   </div>
   <div>
     <div id="escudo" role="img" aria-label="Brasão gerado com os dois sobrenomes"></div>
@@ -170,18 +217,18 @@ dialog#modal img{width:100%;max-height:68vh;object-fit:contain;padding:18px;back
 
 <section id="pecas">
   <h2>Do escudo para a casa e para o corpo</h2>
-  <p>Preço fechado em cada peça. Arte do brasão e frete à parte; produzido depois do pedido e enviado direto do fornecedor para você.</p>
+  <p>Preço fechado em cada peça. <strong>Digite os sobrenomes acima e veja o seu brasão aplicado nos mockups em tempo real.</strong> Arte do brasão e frete à parte; produzido depois do pedido e enviado direto do fornecedor para você.</p>
   <div class="pecas-grade">
-    <article class="peca-card"><img src="assets/peca-tapete.jpg" alt="Brasão familiar aplicado em tapete de entrada" loading="lazy"><h3>Tapete</h3><b>R$ 299,90</b><a class="btn" href="pecas.html?peca=tapete">Pedir tapete</a></article>
-    <article class="peca-card"><img src="assets/peca-polo.jpg" alt="Polo com brasão familiar pequeno no peito" loading="lazy"><h3>Polo</h3><b>R$ 129,90 · bordado R$ 179,90</b><a class="btn" href="pecas.html?peca=polo">Pedir polo</a></article>
-    <article class="peca-card"><img src="assets/peca-quadro.jpg" alt="Quadro com brasão familiar na parede" loading="lazy"><h3>Quadro</h3><b>R$ 149,90</b><a class="btn" href="pecas.html?peca=quadro">Pedir quadro</a></article>
-    <article class="peca-card"><img src="assets/peca-banner.jpg" alt="Banner com brasão familiar completo" loading="lazy"><h3>Banner 60×90 cm</h3><b>R$ 149,90</b><a class="btn" href="pecas.html?peca=banner">Pedir banner</a></article>
-    <article class="peca-card"><img src="assets/peca-carimbo.jpg" alt="Carimbo de madeira com brasão familiar" loading="lazy"><h3>Carimbo de madeira</h3><b>R$ 99,90</b><a class="btn" href="pecas.html?peca=carimbo">Pedir carimbo</a></article>
-    <article class="peca-card"><img src="assets/peca-broche.jpg" alt="Broche de metal com brasão familiar" loading="lazy"><h3>Broche/pin</h3><b>R$ 79,90</b><a class="btn" href="pecas.html?peca=broche">Pedir broche/pin</a></article>
-    <article class="peca-card"><img src="assets/peca-patch.jpg" alt="Patch bordado com brasão familiar" loading="lazy"><h3>Patch bordado</h3><b>R$ 49,90</b><a class="btn" href="pecas.html?peca=patch">Pedir patch</a></article>
-    <article class="peca-card"><img src="assets/peca-camiseta.jpg" alt="Camiseta com brasão familiar" loading="lazy"><h3>Camiseta</h3><b>R$ 79,90</b><a class="btn" href="pecas.html?peca=camiseta">Pedir camiseta</a></article>
-    <article class="peca-card"><img src="assets/peca-caneca.jpg" alt="Caneca com brasão familiar aplicado" loading="lazy"><h3>Caneca</h3><b>R$ 79,90</b><a class="btn" href="pecas.html?peca=caneca">Pedir caneca</a></article>
-    <article class="peca-card"><img src="assets/peca-chaveiro.jpg" alt="Kit de chaveiros com brasão familiar aplicado" loading="lazy"><h3>Kit 10 chaveiros</h3><b>R$ 199,00</b><a class="btn" href="pecas.html?peca=chaveiro">Pedir kit</a></article>
+    <article class="peca-card"><span class="mockup-live" data-mockup="tapete"><img src="assets/peca-tapete.jpg" alt="Brasão familiar aplicado em tapete de entrada" loading="lazy"></span><h3>Tapete</h3><b>R$ 299,90</b><a class="btn" href="pecas.html?peca=tapete">Pedir tapete</a></article>
+    <article class="peca-card"><span class="mockup-live" data-mockup="polo"><img src="assets/peca-polo.jpg" alt="Polo com brasão familiar pequeno no peito" loading="lazy"></span><h3>Polo</h3><b>R$ 129,90 · bordado R$ 179,90</b><a class="btn" href="pecas.html?peca=polo">Pedir polo</a></article>
+    <article class="peca-card"><span class="mockup-live" data-mockup="quadro"><img src="assets/peca-quadro.jpg" alt="Quadro com brasão familiar na parede" loading="lazy"></span><h3>Quadro</h3><b>R$ 149,90</b><a class="btn" href="pecas.html?peca=quadro">Pedir quadro</a></article>
+    <article class="peca-card"><span class="mockup-live" data-mockup="banner"><img src="assets/peca-banner.jpg" alt="Banner com brasão familiar completo" loading="lazy"></span><h3>Banner 60×90 cm</h3><b>R$ 149,90</b><a class="btn" href="pecas.html?peca=banner">Pedir banner</a></article>
+    <article class="peca-card"><span class="mockup-live" data-mockup="carimbo"><img src="assets/peca-carimbo.jpg" alt="Carimbo de madeira com brasão familiar" loading="lazy"></span><h3>Carimbo de madeira</h3><b>R$ 99,90</b><a class="btn" href="pecas.html?peca=carimbo">Pedir carimbo</a></article>
+    <article class="peca-card"><span class="mockup-live" data-mockup="broche"><img src="assets/peca-broche.jpg" alt="Broche de metal com brasão familiar" loading="lazy"></span><h3>Broche/pin</h3><b>R$ 79,90</b><a class="btn" href="pecas.html?peca=broche">Pedir broche/pin</a></article>
+    <article class="peca-card"><span class="mockup-live" data-mockup="patch"><img src="assets/peca-patch.jpg" alt="Patch bordado com brasão familiar" loading="lazy"></span><h3>Patch bordado</h3><b>R$ 49,90</b><a class="btn" href="pecas.html?peca=patch">Pedir patch</a></article>
+    <article class="peca-card"><span class="mockup-live" data-mockup="camiseta"><img src="assets/peca-camiseta.jpg" alt="Camiseta com brasão familiar" loading="lazy"></span><h3>Camiseta</h3><b>R$ 79,90</b><a class="btn" href="pecas.html?peca=camiseta">Pedir camiseta</a></article>
+    <article class="peca-card"><span class="mockup-live" data-mockup="caneca"><img src="assets/peca-caneca.jpg" alt="Caneca com brasão familiar aplicado" loading="lazy"></span><h3>Caneca</h3><b>R$ 79,90</b><a class="btn" href="pecas.html?peca=caneca">Pedir caneca</a></article>
+    <article class="peca-card"><span class="mockup-live" data-mockup="chaveiro"><img src="assets/peca-chaveiro.jpg" alt="Kit de chaveiros com brasão familiar aplicado" loading="lazy"></span><h3>Kit 10 chaveiros</h3><b>R$ 199,00</b><a class="btn" href="pecas.html?peca=chaveiro">Pedir kit</a></article>
   </div>
   <p style="margin-top:24px"><a class="btn" href="pecas.html">Vista seu brasão</a> <a class="btn secundario" href="pedido.html" style="color:var(--verm);border-color:var(--verm)">Quero meu Brasão</a></p>
 </section>
@@ -202,11 +249,10 @@ dialog#modal img{width:100%;max-height:68vh;object-fit:contain;padding:18px;back
 <section class="duas">
   <div>
     <h2>Preto e branco ou cor?</h2>
-    <div class="comp">
-      <img src="assets/combo-silva-santos.jpg" alt="Brasão Silva e Santos colorido">
-      <img id="pb" src="assets/combo-silva-santos-pb.jpg" alt="Brasão Silva e Santos em preto e branco">
+    <div class="pb-cor">
+      <figure><img src="assets/combo-silva-santos.jpg" alt="Brasão Silva e Santos colorido"><figcaption>Colorido · R$ 89,90</figcaption></figure>
+      <figure><img src="assets/combo-silva-santos-pb.jpg" alt="Brasão Silva e Santos em preto e branco"><figcaption>Preto e branco · R$ 49,90</figcaption></figure>
     </div>
-    <input type="range" id="r" value="50" aria-label="Comparar preto e branco com colorido" style="max-width:460px">
   </div>
   <div>
     <h2>Como funciona</h2>
@@ -235,10 +281,9 @@ dialog#modal img{width:100%;max-height:68vh;object-fit:contain;padding:18px;back
 
 <dialog id="modal"><h3 id="mt"></h3><img id="mi" alt=""><p><a class="btn" href="pedido.html">Quero um assim</a></p><p><a id="mp" href="#">Ver página completa</a></p><form method="dialog"><button class="btn">Fechar</button></form></dialog>
 <div class="barra"><span>A partir de R$ 49,90 · Pix integral · envio imediato</span><a class="btn" href="#montar">Montar o meu</a></div>
-<script src="assets/gerador.js"></script>
+<script src="assets/gerador.js?v=20261221-mockups"></script>
 <script>
 const $=s=>document.querySelector(s),base='';
-$('#r').oninput=e=>$('#pb').style.clipPath=`inset(0 ${100-e.target.value}% 0 0)`;
 const nome=s=>s[0].toUpperCase()+s.slice(1);
 const solo='silva santos oliveira souza costa pereira almeida ferreira rodrigues gomes'.split(' ');
 const pares='silva-santos silva-oliveira santos-souza oliveira-costa pereira-almeida ferreira-rodrigues gomes-silva costa-ferreira souza-pereira almeida-gomes rodrigues-santos oliveira-ferreira'.split(' ');
@@ -253,7 +298,7 @@ let cor=0,atual=null,voltaLema=0;
 function desenha(){
   const a=$('#a').value.trim(),b=$('#b').value.trim();
   atual=BrasaoGerador.gerar(a,b,cor,$('#lema').value);$('#lema-sugestao').textContent=BrasaoGerador.sugerirLema(a,b,voltaLema);$('#lema-contador').textContent=$('#lema').value.length+'/42';
-  $('#escudo').innerHTML=atual.svg;
+  $('#escudo').innerHTML=atual.svg;BrasaoGerador.aplicarMockups(atual.svg);
   $('#aviso').textContent=(a.length>30||b.length>30)?'Sobrenome com mais de 30 caracteres: confira se está completo — nada foi cortado aqui, mas no pedido o limite é 30 por sobrenome.':(a.length===30||b.length===30?'Limite de 30 caracteres por sobrenome atingido.':'');
   $('#significado').textContent=(!a&&!b?'Exemplo — digite os sobrenomes da sua família. ':'')+(a||'Primeiro sobrenome')+': '+atual.simboloA+' · '+(b||a||'segundo sobrenome')+': '+atual.simboloB+' · lema “'+atual.lema.toLowerCase()+'”';
 }

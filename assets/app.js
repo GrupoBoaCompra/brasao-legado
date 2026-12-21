@@ -22,7 +22,6 @@ applyFilter();
 // FAQ: fecha os outros (acordeão)
 $$('details.faq-item').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)$$('details.faq-item').forEach(o=>{if(o!==d)o.open=false})}));
 // comparador PB x cor
-$$('.compare input[type=range]').forEach(r=>{const box=r.closest('.compare');const set=()=>box.style.setProperty('--pos',r.value+'%');r.addEventListener('input',set);set()});
 // modal de preview
 const dlg=$('#preview');
 $$('[data-preview]').forEach(btn=>btn.addEventListener('click',async()=>{
