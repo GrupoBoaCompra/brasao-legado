@@ -140,9 +140,9 @@ body.page-pecas header.site nav a:hover{background:#ffffff14;color:#fff}
 body.page-pecas header.site nav a.nav-cta{background:#d3b97f;color:#10150f;box-shadow:none;font-weight:600}
 body.page-pecas .answer{background:#ffffff08;border:1px solid #d3b97f66;outline:1px solid #d3b97f33;outline-offset:-10px;border-radius:2px;box-shadow:none;color:#efe8d8;padding:30px clamp(22px,4vw,40px);max-width:none}
 body.page-pecas .gerador-grid label{font-weight:400;margin:16px 0 2px}
-body.page-pecas .gerador-grid input[type=text]{width:100%;padding:12px 16px;margin:4px 0 12px;background:#fff;color:#151a2b;border:0;border-radius:12px;font:inherit}
+body.page-pecas .gerador-grid input[type=text],body.page-pecas .gerador-grid select{width:100%;padding:12px 16px;margin:4px 0 12px;background:#fff;color:#151a2b;border:0;border-radius:12px;font:inherit}
 body.page-pecas .gerador-grid input[type=text]::placeholder{color:#6f6050}
-body.page-pecas .gerador-grid input[type=text]:focus-visible{outline:3px solid #d3b97f;outline-offset:2px}
+body.page-pecas .gerador-grid input[type=text]:focus-visible,body.page-pecas .gerador-grid select:focus-visible{outline:3px solid #d3b97f;outline-offset:2px}
 body.page-pecas .cor-chips button,body.page-pecas .peca-chips button{border:1px solid #8890b8;background:none;color:#efe8d8;border-radius:99px;padding:8px 16px;cursor:pointer;font:inherit;font-weight:400;transition:.2s}
 body.page-pecas .cor-chips button:hover,body.page-pecas .peca-chips button:hover{border-color:#d3b97f}
 body.page-pecas .cor-chips button[aria-pressed=true],body.page-pecas .peca-chips button[aria-pressed=true]{background:#b89a5e;color:#151a2b;border-color:#b89a5e}

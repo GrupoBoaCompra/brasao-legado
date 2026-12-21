@@ -175,6 +175,8 @@ pix_copia_e_cola:payload
 /* ---------- pedido de peça (pecas.html) ---------- */
 function initCotacaoPeca(){
  const btn=$('#p-pedir');if(!btn||!$('#p-nome'))return;
+ const cepEl=$('#p-cep');
+ if(cepEl)cepEl.addEventListener('input',()=>{const d=cepEl.value.replace(/\D/g,'').slice(0,8);cepEl.value=d.length>5?d.slice(0,5)+'-'+d.slice(5):d;cepEl.removeAttribute('aria-invalid')});
  let cotacao=null;
  btn.addEventListener('click',async()=>{
   const nome=$('#p-nome').value.trim(),email=$('#p-email').value.trim(),whats=$('#p-whats').value.trim();
@@ -185,6 +187,10 @@ function initCotacaoPeca(){
    aviso.textContent='Para pedir direto pelo site, preencha nome, e-mail válido, WhatsApp com DDD e pelo menos o primeiro sobrenome.';
    return;
   }
+  const cepDigitos=cepEl?cepEl.value.replace(/\D/g,''):'';
+  if(cepDigitos.length!==8){aviso.textContent='Informe um CEP válido com 8 números para calcular o frete.';if(cepEl){cepEl.setAttribute('aria-invalid','true');cepEl.focus()}return}
+  const cep=cepDigitos.slice(0,5)+'-'+cepDigitos.slice(5);if(cepEl)cepEl.value=cep;
+  if(!$('#p-tam').value){aviso.textContent='Escolha o tamanho/opção do fornecedor.';$('#p-tam').focus();return}
   if(!cotacao)cotacao=codigoPedido('COT');
   const pecaEl=document.querySelector('#p-pecas [aria-pressed="true"]');const peca=(pecaEl?.textContent||'Peça').split(' · ')[0];const precoPeca=parseFloat(pecaEl?.dataset.preco||'0');const qtd=Math.max(1,parseInt($('#p-qtd').value,10)||1);
   const cor=document.querySelector('#p-cores [aria-pressed="true"]')?.textContent||'';
@@ -192,17 +198,21 @@ function initCotacaoPeca(){
    _subject:'[PEDIDO DE PEÇA] '+cotacao.codigo+' — '+peca,
    _replyto:email,tipo:'pedido_peca',tipo_envio:'pedido_peca',status:'aguardando frete/prazo',produto:peca,valor:(precoPeca*qtd).toFixed(2),mensagem:'Peca '+peca+' x'+qtd+' · brasao '+a+(b?' + '+b:'')+' · '+cor,codigo_cotacao:cotacao.codigo,
    nome,email,whatsapp:whats,sobrenome_1:a,sobrenome_2:b||'(um sobrenome só)',cor,lema_bordao:($('#p-lema')?$('#p-lema').value.trim().slice(0,42):'')||'(usar sugestão do gerador)',
-   peca,preco_peca:precoPeca.toFixed(2),preco_peca_rotulo:'R$ '+precoPeca.toFixed(2).replace('.',','),subtotal_pecas:(precoPeca*qtd).toFixed(2),arte:'à parte (R$ 49,90 PB / R$ 89,90 cor / R$ 149,90 Legado)',frete:'à parte, confirmar pela cidade/UF antes do Pix',
+   peca,preco_peca:precoPeca.toFixed(2),preco_peca_rotulo:'R$ '+precoPeca.toFixed(2).replace('.',','),subtotal_pecas:(precoPeca*qtd).toFixed(2),arte:'à parte (R$ 49,90 PB / R$ 89,90 cor / R$ 149,90 Legado)',frete:'à parte, confirmar pelo CEP antes do Pix',
    quantidade:String(qtd),
-   tamanho_medida:$('#p-tam').value.trim()||'-',
-   cidade_uf_entrega:$('#p-cidade').value.trim()||'-',
+   tamanho_medida:$('#p-tam').value,
+   opcao_fornecedor:$('#p-tam').value,
+   cep,cep_entrega:cep,
    fluxo:'Pedido no site; Pix integral da arte + peça (preço fechado) + frete confirmado; arte final direto ao fornecedor/gráfica; fornecedor produz e envia direto ao cliente.'
   };
-  aviso.textContent='Gravando pedido da peça '+cotacao.codigo+' na planilha da operação…';
+  aviso.textContent='Enviando o pedido '+cotacao.codigo+' para a planilha de pedidos da operação (Google Sheets)…';
+  btn.disabled=true;const rotuloBtn=btn.textContent;btn.textContent='Enviando pedido…';
   try{await enviarPlanilha(campos);
-   aviso.textContent='Pedido '+cotacao.codigo+' gravado: '+peca+' por '+campos.preco_peca_rotulo+' (arte e frete à parte). A operação confirma frete/prazo no seu e-mail/WhatsApp antes do Pix.';
+   aviso.textContent='Pedido '+cotacao.codigo+' recebido e gravado na planilha da operação: '+peca+' · '+campos.opcao_fornecedor+' · CEP '+cep+' · '+campos.preco_peca_rotulo+' (arte e frete à parte). Nada foi cobrado agora; a operação confirma frete e prazo no seu e-mail/WhatsApp antes do Pix.';
+   btn.textContent='Pedido enviado ✓';
   }catch(e){
    aviso.innerHTML='Não consegui gravar na planilha agora. <a href="'+mailtoFallback(campos._subject,Object.entries(campos).filter(([k])=>!k.startsWith('_')).map(([k,v])=>k+': '+v).join('\n'))+'">Enviar por e-mail</a> já preenchido.';
+   btn.disabled=false;btn.textContent=rotuloBtn;
   }
  });
  if(params.get('cotacao')){
