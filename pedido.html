@@ -53,7 +53,13 @@
      <option value="elite-legado">Bundle Elite + Brasão Legado — R$ 197,00</option>
     </select></div>
    </div>
-   <label for="c-obs">Quem entra no brasão, valores da família, lema (opcional)</label>
+   <label for="c-lema">Bordão / lema da família (vai na faixa do brasão)</label>
+   <input type="text" id="c-lema" name="lema_form" maxlength="42" placeholder="Escreva o bordão da sua casa" autocomplete="off">
+   <p style="margin:4px 0 14px">Sugestão: <strong id="c-lema-sugestao"></strong>
+    <button type="button" id="c-lema-usar">Usar sugestão</button>
+    <button type="button" id="c-lema-outra">Gerar outra</button>
+    <small id="c-lema-contador"></small></p>
+   <label for="c-obs">Quem entra no brasão, valores da família (opcional)</label>
    <textarea id="c-obs" name="observacoes_form" rows="3" placeholder="Ex.: casal + 2 filhos; fé, trabalho e casa; lema Raiz, Honra, Futuro"></textarea>
    <label style="font-weight:600"><input type="checkbox" id="c-pago" name="pago_form"> Já paguei o Pix deste pedido</label>
    <label for="c-comprovante">Comprovante do Pix (opcional)</label>
@@ -86,7 +92,7 @@
  </ol>
  <p>Quer o brasão numa peça? <a href="pecas.html">Faça sua peça da sua família</a> e peça a cotação direto pelo formulário daquela página — preço a consultar.</p>
  <h2>Perguntas frequentes</h2><details class="faq-item"><summary>Como compro direto pelo site, sem Instagram?</summary><p>Tudo é direto aqui: preencha nome, e-mail, WhatsApp, os sobrenomes, a cor e o pacote no formulário de pedido. O site gera o código do pedido e o Pix (QR Code e copia-e-cola) na hora. Você paga o valor integral, envia o pedido pelo botão do formulário e, se quiser, anexa o comprovante. Sem Instagram, sem direct e sem plataforma de checkout.</p></details><details class="faq-item"><summary>Para onde vai meu pedido se o site não tem backend?</summary><p>O site é estático e não tem servidor próprio: o formulário é enviado pelo serviço FormSubmit direto para o e-mail da operação (brasao.legado@proton.me). Na primeira utilização, a operação confirma uma única vez a ativação desse formulário no e-mail. Se o envio falhar, há um botão alternativo que abre seu e-mail já preenchido para a operação.</p></details><details class="faq-item"><summary>Como confirmo o pagamento?</summary><p>Depois de pagar o Pix, marque &#x27;já paguei&#x27;, anexe o comprovante se tiver e clique em &#x27;Enviar confirmação/comprovante&#x27;. O código do pedido vai junto e também está na descrição e no identificador (txid) do Pix, para a operação casar pagamento e pedido. Confirmado o pagamento, o envio do brasão é imediato.</p></details><details class="faq-item"><summary>E peça com o brasão, como cota?</summary><p>Na página Faça sua peça você gera o brasão, escolhe a peça e envia a cotação direto pelo formulário do site (nome, e-mail, WhatsApp, peça, quantidade, medida e cidade/UF). Peça é preço a consultar: a operação responde com valor e prazo cotados com o fornecedor.</p></details>
- <script src="assets/checkout.js" defer></script>
+ <script src="assets/gerador.js"></script><script src="assets/checkout.js" defer></script>
 </div></main>
 <footer class="site"><div class="wrap">
 <p><strong>Brasão Legado</strong> — brasão familiar personalizado a partir de R$ 49,90, pagamento integral no Pix e envio imediato após a confirmação, sem plataforma. Peças e objetos: preço a consultar. Pedido direto no site, sem Instagram: <a href="pedido.html">formulário + Pix</a>.</p>

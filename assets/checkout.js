@@ -188,7 +188,7 @@ function initPedido(){
  const pacoteEl=$('#c-pacote'),status=$('#c-status'),pixBox=$('#pix-box');
  let pedido=null;
  const prefill=(id,chave)=>{const v=params.get(chave);if(v&&$(id))$(id).value=v};
- prefill('#c-a','a');prefill('#c-b','b');prefill('#c-nome','nome');
+ prefill('#c-a','a');prefill('#c-b','b');prefill('#c-nome','nome');prefill('#c-lema','lema');
  if(params.get('pacote')&&PACOTES[params.get('pacote')])pacoteEl.value=params.get('pacote');
  if(params.get('cor')&&$('#c-cor'))$('#c-cor').value=params.get('cor');
  if(params.get('enviado')){
@@ -199,7 +199,7 @@ function initPedido(){
   const p=PACOTES[pacoteEl.value];
   return {pacote:p,
    nome:$('#c-nome').value.trim(),email:$('#c-email').value.trim(),whats:$('#c-whats').value.trim(),
-   a:$('#c-a').value.trim(),b:$('#c-b').value.trim(),cor:$('#c-cor').value,
+   a:$('#c-a').value.trim(),b:$('#c-b').value.trim(),cor:$('#c-cor').value,lema:$('#c-lema')?$('#c-lema').value.trim().slice(0,42):'',
    obs:$('#c-obs')?$('#c-obs').value.trim():''};
  }
  function validar(r){
@@ -240,7 +240,7 @@ function initPedido(){
    _replyto:r.email,
    tipo_envio:tipo,codigo_pedido:pedido.codigo,txid_pix:pedido.txid,
    nome:r.nome,email:r.email,whatsapp:r.whats,
-   sobrenome_1:r.a,sobrenome_2:r.b||'(um sobrenome só)',cor:r.cor,
+   sobrenome_1:r.a,sobrenome_2:r.b||'(um sobrenome só)',cor:r.cor,lema_bordao:r.lema||'(usar sugestão do gerador)',
    pacote:r.pacote.nome,valor:r.pacote.rotulo,
    pagamento_declarado:pago?'Cliente declara já ter pago':'Aguardando pagamento',
    observacoes:r.obs||'-',pix_copia_e_cola:payload
@@ -276,6 +276,13 @@ function initPedido(){
   mail.href=mailtoFallback(campos._subject,corpo);
  });
  pacoteEl.addEventListener('change',()=>{pedido=null;pixBox.hidden=true});
+ let voltaLema=0;
+ const sugLema=()=>{if(window.BrasaoGerador&&$('#c-lema-sugestao')){$('#c-lema-sugestao').textContent=BrasaoGerador.sugerirLema($('#c-a').value.trim(),$('#c-b').value.trim(),voltaLema);$('#c-lema-contador').textContent=$('#c-lema').value.length+'/42'}};
+ ['#c-a','#c-b'].forEach(id=>$(id).addEventListener('input',()=>{voltaLema=0;sugLema()}));
+ if($('#c-lema')){$('#c-lema').addEventListener('input',sugLema);
+  $('#c-lema-usar').addEventListener('click',()=>{$('#c-lema').value=$('#c-lema-sugestao').textContent;sugLema()});
+  $('#c-lema-outra').addEventListener('click',()=>{voltaLema++;sugLema()});}
+ sugLema();
 }
 
 /* ---------- cotação de peça (pecas.html) ---------- */
@@ -296,7 +303,7 @@ function initCotacaoPeca(){
   const campos={
    _subject:'[COTAÇÃO DE PEÇA] '+cotacao.codigo+' — '+peca,
    _replyto:email,tipo_envio:'cotacao_peca',codigo_cotacao:cotacao.codigo,
-   nome,email,whatsapp:whats,sobrenome_1:a,sobrenome_2:b||'(um sobrenome só)',cor,
+   nome,email,whatsapp:whats,sobrenome_1:a,sobrenome_2:b||'(um sobrenome só)',cor,lema_bordao:($('#p-lema')?$('#p-lema').value.trim().slice(0,42):'')||'(usar sugestão do gerador)',
    peca,preco:'a consultar (cotar peça + frete e confirmar prazo na cotação)',
    quantidade:$('#p-qtd').value.trim()||'1',
    tamanho_medida:$('#p-tam').value.trim()||'-',

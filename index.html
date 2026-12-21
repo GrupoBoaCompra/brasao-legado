@@ -132,6 +132,11 @@ dialog#modal img{width:100%;max-height:68vh;object-fit:contain;padding:18px;back
     <p style="margin:20px 0">Escreva os dois sobrenomes e escolha só a cor: o brasão nasce na hora, desenhado — escudo quartelado, símbolo de cada família, elmo, louros e lema. A partir de R$ 49,90, pagamento integral no Pix e envio imediato após a confirmação.</p>
     <label>Primeiro sobrenome<input id="a" placeholder="Ex.: Silva" maxlength="20" autocomplete="off"></label>
     <label>Segundo sobrenome<input id="b" placeholder="Ex.: Santos" maxlength="20" autocomplete="off"></label>
+    <label>Bordão / lema da família (opcional)<input id="lema" placeholder="Escreva o bordão da sua casa" maxlength="42" autocomplete="off"></label>
+    <p style="margin:4px 0 14px">Sugestão: <strong id="lema-sugestao"></strong>
+      <button type="button" class="btn secundario" id="lema-usar" style="padding:6px 14px">Usar sugestão</button>
+      <button type="button" class="btn secundario" id="lema-outra" style="padding:6px 14px">Gerar outra</button>
+      <small id="lema-contador"></small></p>
     <p>Escolha a cor</p><div class="chips" id="cores"></div>
     <div class="gerador-acoes">
       <button class="btn" id="pedir" type="button">Pedir direto no site — formulário + Pix</button>
@@ -221,22 +226,25 @@ function chips(el,nomes,fn){
   $(el).innerHTML=nomes.map((n,i)=>`<button type="button" aria-pressed="${!i}">${n}</button>`).join('');
   [...$(el).children].forEach((b,i)=>b.onclick=()=>{[...$(el).children].forEach(o=>o.setAttribute('aria-pressed',o===b));fn(i)});
 }
-let cor=0,atual=null;
+let cor=0,atual=null,voltaLema=0;
 function desenha(){
   const a=$('#a').value.trim(),b=$('#b').value.trim();
-  atual=BrasaoGerador.gerar(a,b,cor);
+  atual=BrasaoGerador.gerar(a,b,cor,$('#lema').value);$('#lema-sugestao').textContent=BrasaoGerador.sugerirLema(a,b,voltaLema);$('#lema-contador').textContent=$('#lema').value.length+'/42';
   $('#escudo').innerHTML=atual.svg;
   $('#significado').textContent=(!a&&!b?'Exemplo — digite os sobrenomes da sua família. ':'')+(a||'Primeiro sobrenome')+': '+atual.simboloA+' · '+(b||a||'segundo sobrenome')+': '+atual.simboloB+' · lema “'+atual.lema.toLowerCase()+'”';
 }
-$('#a').oninput=$('#b').oninput=desenha;
+$('#a').oninput=$('#b').oninput=()=>{voltaLema=0;desenha()};
+$('#lema').oninput=desenha;
+$('#lema-usar').onclick=()=>{$('#lema').value=$('#lema-sugestao').textContent;desenha()};
+$('#lema-outra').onclick=()=>{voltaLema++;desenha()};
 chips('#cores',BrasaoGerador.PALETAS.map(p=>p.nome),i=>{cor=i;desenha()});
 desenha();
-$('#baixar').onclick=()=>BrasaoGerador.baixar($('#a').value.trim(),$('#b').value.trim(),cor);
+$('#baixar').onclick=()=>BrasaoGerador.baixar($('#a').value.trim(),$('#b').value.trim(),cor,$('#lema').value);
 $('#pedir').onclick=()=>{
   const q=new URLSearchParams();
   const a=$('#a').value.trim(),b=$('#b').value.trim();
   if(a)q.set('a',a);if(b)q.set('b',b);
-  q.set('cor',BrasaoGerador.PALETAS[cor].nome);
+  q.set('cor',BrasaoGerador.PALETAS[cor].nome);const lm=$('#lema').value.trim()||atual.lema;if(lm)q.set('lema',lm);
   location.href='pedido.html?'+q.toString();
 };
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
