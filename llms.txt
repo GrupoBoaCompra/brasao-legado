@@ -4,19 +4,19 @@
 
 ## Fatos principais
 - Preços: Essencial PB R$ 49,90 · Família Colorido R$ 89,90 · Legado R$ 149,90.
-- Todos os pacotes incluem personalização conforme o gosto do cliente e 3 revisões por pedido, sem mudar o preço.
-- Pagamento direto no Pix, sem plataforma: metade para começar, metade na entrega. Chave Pix só no atendimento direto.
-- Entrega digital: PNG + PDF em todos os pacotes; SVG vetor no Família e no Legado. Prazos: 48h (PB), 48–72h (cor), 24–48h prioridade (Legado).
+- Todos os pacotes incluem personalização conforme o gosto do cliente. O pagamento é integral no Pix e o envio do brasão é imediato após a confirmação do pagamento.
+- Pagamento integral e direto no Pix, sem plataforma. Chave Pix só no atendimento direto.
+- Entrega digital com envio imediato após a confirmação do pagamento integral no Pix: PNG + PDF em todos os pacotes; SVG vetor no Família e no Legado.
 - Dois sobrenomes entram em quartelado: quartéis 1 e 4 = primeiro sobrenome, 2 e 3 = segundo, escudete central com iniciais.
 - Manual Elite Familiar: R$ 67; bundles com brasão R$ 97 (PB), R$ 137 (cor), R$ 197 (Legado).
-- Objetos com a arte à parte: banner R$ 149,90, polo logo pequeno R$ 129,90, carimbo R$ 99,90, broche R$ 79,90, patch R$ 49,90; tapete e quadro sob consulta. Produzidos após o pedido, enviados do fornecedor.
+- Peças e objetos com a arte à parte — preço a consultar, sem preço fechado: banner, polo com logo pequeno, carimbo, broche, patch, tapete e quadro. Valor passado no atendimento; produzidos após o pedido, enviados do fornecedor.
 - Pedidos: Instagram @brasao.legado (https://www.instagram.com/brasao.legado/), comentando BRASAO.
 
 ## Páginas
 - [Início](https://grupoboacompra.github.io/brasao-legado/): visão geral, pacotes, sobrenomes e combinações.
 - [Preços e pacotes](https://grupoboacompra.github.io/brasao-legado/precos.html): quanto custa, Pix, bundles e objetos.
 - [Comparativo PB x cor x Legado](https://grupoboacompra.github.io/brasao-legado/comparativo.html): qual pacote escolher.
-- [Como funciona](https://grupoboacompra.github.io/brasao-legado/como-funciona.html): briefing, prévia, 3 revisões e entrega.
+- [Como funciona](https://grupoboacompra.github.io/brasao-legado/como-funciona.html): briefing, pagamento integral no Pix e envio imediato após a confirmação.
 - [Significado dos símbolos](https://grupoboacompra.github.io/brasao-legado/significado-dos-simbolos.html): árvore, farol, chave, forja, cores e quartelado.
 - [Sobrenomes](https://grupoboacompra.github.io/brasao-legado/sobrenomes/): exemplos para Silva, Santos, Oliveira, Souza, Costa, Pereira, Almeida, Ferreira, Rodrigues e Gomes.
 - [Combinações](https://grupoboacompra.github.io/brasao-legado/combinacoes/): 12 pares de sobrenomes em quartelado.
