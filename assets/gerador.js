@@ -156,14 +156,17 @@ function gerar(a,b,corIdx,lemaCustom){
    <path d="M118 648 L82 632 L96 674 L82 716 L118 700 M522 648 L558 632 L544 674 L558 716 L522 700" fill="${pal.pb?'#333':pal.s}" stroke="${ouro}" stroke-width="3.4"/>
    <text font-family="Georgia,'Times New Roman',serif" font-size="${fonteLema}" font-weight="700" letter-spacing="${espacoLema}" fill="${pal.pb?'#f4f1e8':claro}"><textPath href="#${idLema}" xlink:href="#${idLema}" startOffset="50%" text-anchor="middle"${ajusteLema}>${esc(lema)}</textPath></text>
   </g>
-  <g clip-path="url(#${idEscudo})" pointer-events="none" font-family="Georgia,'Times New Roman',serif" font-size="48" font-weight="700" letter-spacing="7" fill="#ffffff" stroke="#000000" stroke-width="1.6" paint-order="stroke" opacity=".38">
-   <g transform="rotate(-24 320 410)" text-anchor="middle">
-    <text x="320" y="282">PRÉVIA • PRÉVIA</text>
-    <text x="320" y="410">PRÉVIA • PRÉVIA</text>
-    <text x="320" y="538">PRÉVIA • PRÉVIA</text>
+  ${speck}
+  <g clip-path="url(#${idEscudo})" pointer-events="none">
+   <g transform="rotate(-24 320 410)">
+    <rect x="-160" y="238" width="960" height="344" fill="#000000" opacity=".14"/>
+    <g text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="800" letter-spacing="5" fill="#ffffff" fill-opacity=".52" stroke="#000000" stroke-opacity=".62" stroke-width="3.4" paint-order="stroke" stroke-linejoin="round">
+     <text x="320" y="292">PRÉVIA • PRÉVIA</text>
+     <text x="320" y="406">PRÉVIA • PRÉVIA</text>
+     <text x="320" y="520">PRÉVIA • PRÉVIA</text>
+    </g>
    </g>
   </g>
-  ${speck}
  </svg>`;
   return {svg,simboloA:SIMBOLOS[kA].nome,simboloB:SIMBOLOS[kB].nome,significadoA:SIMBOLOS[kA].sig,significadoB:SIMBOLOS[kB].sig,lema,cor:pal.nome,pb:!!pal.pb};
 }
