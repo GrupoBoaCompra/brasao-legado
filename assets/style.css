@@ -73,7 +73,7 @@ details[open] summary:after{transform:translateY(-50%) rotate(45deg);background:
 .cta-band{background:radial-gradient(600px 300px at 85% 0%,#8f1d3366,transparent),linear-gradient(145deg,#1d130c,#33190f);color:#f8eed6;border-radius:26px;padding:clamp(28px,5vw,48px);text-align:center;margin:44px 0;box-shadow:var(--shadow)}
 .cta-band h2{color:#fff;margin-top:0}.cta-band p{max-width:42em;margin:0 auto 22px;color:#eadfc6}
 .sticky-cta{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:70;display:flex;align-items:center;gap:14px;background:rgba(23,17,12,.96);color:#f8eed6;border:1px solid #c2943a77;border-radius:999px;padding:9px 10px 9px 22px;box-shadow:0 20px 48px #0008;max-width:calc(100vw - 24px)}
-.sticky-cta b{white-space:nowrap}.sticky-cta span{color:#d8c49a;font-size:.9rem;white-space:nowrap}.sticky-cta .cta{padding:12px 20px;white-space:nowrap}
+.sticky-cta{transition:transform .25s,opacity .25s}.sticky-cta.oculta{transform:translate(-50%,140%);opacity:0;pointer-events:none}.sticky-cta b{white-space:nowrap}.sticky-cta span{color:#d8c49a;font-size:.9rem;white-space:nowrap}.sticky-cta .cta{padding:12px 20px;white-space:nowrap}
 dialog#preview{border:0;border-radius:24px;padding:0;max-width:min(920px,94vw);width:920px;background:var(--cream);box-shadow:0 34px 90px #0009}
 dialog#preview::backdrop{background:rgba(15,9,5,.72);backdrop-filter:blur(5px)}
 .modal{display:grid;grid-template-columns:1fr 1fr}.modal-img{background:radial-gradient(ellipse at 50% 38%,#2c2318,#130e09 80%);min-height:520px;padding:28px}.modal-img img{width:100%;height:100%;max-height:76vh;object-fit:contain;display:block}
@@ -171,7 +171,7 @@ body.page-pecas .sticky-cta span{color:#cfc7b4}
 body.page-pecas #progress{background:#d3b97f}
 @media(max-width:620px){body.page-pecas header.site nav{border:0;background:none;padding:0}body.page-pecas .cta{padding:12px 18px}}
 
-/* checkout direto + cotação */
+/* checkout direto + pedido de peça */
 .checkout-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start;margin:26px 0}
 .checkout-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:0 10px 28px rgba(46,29,10,.08)}
 .checkout-card label{display:block;font-weight:800;margin:14px 0 4px}
@@ -182,7 +182,7 @@ body.page-pecas #progress{background:#d3b97f}
 .checkout-status.ok{display:block;background:#e9f4e4;border:1px solid #9db98d;color:#2d4a22}
 .checkout-status.erro{display:block;background:#fbe7e7;border:1px solid #d99;color:#6d1420}
 #pix-box{text-align:center}
-#pix-qr{width:min(300px,80vw);margin:14px auto;background:#fff;padding:12px;border:1px solid var(--line);border-radius:16px}
+#pix-qr{width:min(340px,88vw);margin:14px auto;background:#fff;padding:0;border:1px solid var(--line);border-radius:16px}
 #pix-qr svg{width:100%;height:auto;display:block}
 #pix-copia{width:100%;min-height:86px;padding:12px;border:2px dashed var(--gold);border-radius:12px;font:600 .82rem ui-monospace,monospace;background:#fffdf7;color:var(--ink);word-break:break-all}
 .pix-codigo{font:700 1.25rem Georgia,serif;color:var(--bord)}

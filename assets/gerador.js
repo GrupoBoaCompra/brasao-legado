@@ -15,6 +15,7 @@ const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCas
 function hash(s){let h=2166136261;for(const c of norm(s)||'familia'){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
 function rng(seed){let a=seed>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let seqGerador=0;
 
 /* Biblioteca de símbolos: animais, plantas, objetos, arquitetura, celeste.
    svg = paths oficiais otimizados, cores tokenizadas (%%F%% claro, %%G%% ouro,
@@ -89,7 +90,7 @@ function coresCharge(pal,sobreClaro){
 }
 function carga(k,cx,cy,maxW,maxH,pal,sobreClaro){
   const c=SIMBOLOS[k],bb=c.bb;
-  const esc_=Math.min((bb[2]/bb[3]>2?maxW*1.18:maxW)/bb[2],maxH/bb[3]);
+  const esc_=Math.min(maxW/bb[2],maxH/bb[3]);
   const w=bb[2]*esc_,h=bb[3]*esc_;
   let svg=c.svg;const mapa=coresCharge(pal,sobreClaro);if(k==='bigorna'&&!sobreClaro){const t=mapa['%%D%%'];mapa['%%D%%']=mapa['%%F%%'];mapa['%%F%%']=t}
   for(const t in mapa)svg=svg.split(t).join(mapa[t]);
@@ -106,12 +107,17 @@ function gerar(a,b,corIdx,lemaCustom){
   let speck='';for(let i=0;i<260;i++){speck+=`<circle cx="${(90+r()*460).toFixed(0)}" cy="${(30+r()*690).toFixed(0)}" r="${(r()*1.7+.4).toFixed(1)}" fill="#000" opacity="${(r()*.16).toFixed(2)}"/>`}
   let hatch='';for(let x=-420;x<460;x+=13)hatch+=`<path d="M${x} 640 L${x+430} 180" stroke="#000" stroke-width="1.1" opacity=".13"/>`;
   const estrelinhas=(cx,cy,c)=>[[-52,-58],[52,-58]].map(([dx,dy])=>`<path d="${estrela8(cx+dx,cy+dy,13,5)}" fill="${c}"/>`).join('');
-  const fonteLema=lema.length<=24?21:lema.length<=32?18:lema.length<=38?16:14.5;
+  const fonteLema=lema.length<=18?22:lema.length<=24?20:lema.length<=32?17.5:lema.length<=38?15.5:14;
+  const espacoLema=lema.length<=24?1.8:lema.length<=32?1.2:.6;
+  const larguraLema=lema.length*(fonteLema*.60+espacoLema);
+  const ajusteLema=larguraLema>356?' textLength="356" lengthAdjust="spacingAndGlyphs"':'';
+  const idLema='lema-curva-'+(++seqGerador);
   const svg=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 760" role="img" aria-label="Brasão gerado para ${esc(A)} e ${esc(B)}">
   <defs>
    <clipPath id="escudo-clip"><path d="M150 196 H490 V400 C490 512 424 584 320 624 C216 584 150 512 150 400Z"/></clipPath>
    <linearGradient id="brilho" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".20"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".24"/></linearGradient>
    <pattern id="pontos" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2.2" fill="#000" opacity=".14"/><circle cx="19" cy="19" r="2.2" fill="#fff" opacity=".10"/></pattern>
+   <path id="${idLema}" d="M132 674 C210 648 430 648 508 674" fill="none"/>
   </defs>
   ${lambrequim(pal,-1)}${lambrequim(pal,1)}
   ${pluma(pal,seed)}${elmo(pal)}
@@ -122,10 +128,10 @@ function gerar(a,b,corIdx,lemaCustom){
    <rect x="320" y="410" width="170" height="230" fill="${pal.p}"/>
    <rect x="150" y="196" width="340" height="444" fill="url(#pontos)"/>
    ${pal.pb?hatch:''}
-   ${carga(kA,235,303,138,182,pal,false)}
-   ${carga(kB,405,303,138,182,pal,!!pal.pb)}
-   ${carga(kB,235,505,112,150,pal,!!pal.pb)}
-   ${carga(kA,405,505,112,150,pal,false)}
+   ${carga(kA,235,300,116,154,pal,false)}
+   ${carga(kB,405,300,116,154,pal,!!pal.pb)}
+   ${carga(kB,235,498,94,124,pal,!!pal.pb)}
+   ${carga(kA,405,498,94,124,pal,false)}
    <path d="M320 196 V640 M150 410 H490" stroke="${ouro}" stroke-width="5"/>
    <rect x="150" y="196" width="340" height="444" fill="url(#brilho)"/>
   </g>
@@ -139,24 +145,12 @@ function gerar(a,b,corIdx,lemaCustom){
   <g>
    <path d="M118 648 C190 622 450 622 522 648 L522 700 C450 676 190 676 118 700Z" fill="${pal.pb?'#161616':pal.p}" stroke="${ouro}" stroke-width="4"/>
    <path d="M118 648 L82 632 L96 674 L82 716 L118 700 M522 648 L558 632 L544 674 L558 716 L522 700" fill="${pal.pb?'#333':pal.s}" stroke="${ouro}" stroke-width="3.4"/>
-   <text x="320" y="678" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="${fonteLema}" font-weight="700" letter-spacing="2" fill="${pal.pb?'#f4f1e8':claro}">${esc(lema)}</text>
+   <text font-family="Georgia,'Times New Roman',serif" font-size="${fonteLema}" font-weight="700" letter-spacing="${espacoLema}" fill="${pal.pb?'#f4f1e8':claro}"><textPath href="#${idLema}" xlink:href="#${idLema}" startOffset="50%" text-anchor="middle"${ajusteLema}>${esc(lema)}</textPath></text>
   </g>
+  <text x="320" y="444" text-anchor="middle" transform="rotate(-18 320 444)" font-family="Georgia,'Times New Roman',serif" font-size="58" font-weight="700" letter-spacing="10" fill="#ffffff" stroke="#000000" stroke-width="1" opacity=".13" pointer-events="none">PRÉVIA</text>
   ${speck}
  </svg>`;
   return {svg,simboloA:SIMBOLOS[kA].nome,simboloB:SIMBOLOS[kB].nome,significadoA:SIMBOLOS[kA].sig,significadoB:SIMBOLOS[kB].sig,lema,cor:pal.nome,pb:!!pal.pb};
 }
-function baixar(a,b,corIdx,lemaCustom){
-  const {svg}=gerar(a,b,corIdx,lemaCustom);
-  const img=new Image();
-  const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}));
-  img.onload=()=>{
-    const c=document.createElement('canvas');c.width=1280;c.height=1520;
-    const x=c.getContext('2d');x.fillStyle='#0d1a14';x.fillRect(0,0,c.width,c.height);
-    x.drawImage(img,40,20,1200,1425);URL.revokeObjectURL(url);
-    const nome='brasao-'+norm(a||'familia').replace(/ /g,'-')+(b&&norm(b)!==norm(a)?'-'+norm(b).replace(/ /g,'-'):'')+'.png';
-    const l=document.createElement('a');l.download=nome;l.href=c.toDataURL('image/png');l.click();
-  };
-  img.src=url;
-}
-window.BrasaoGerador={PALETAS,SIMBOLOS,gerar,baixar,simboloDe,sugerirLema,limparLema,LEMA_MAX,norm};
+window.BrasaoGerador={PALETAS,SIMBOLOS,gerar,simboloDe,sugerirLema,limparLema,LEMA_MAX,norm};
 })();

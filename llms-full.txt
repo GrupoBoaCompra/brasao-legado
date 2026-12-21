@@ -10,7 +10,7 @@ PACOTES
 - Legado: R$ 149,90. 1 brasão completo PB + cor, tudo do Família + PDF de quadro A3 + folha de significado dos símbolos + arquivo para camiseta, envio imediato após a confirmação do pagamento integral no Pix.
 
 ELITE FAMILIAR E OBJETOS
-Manual Elite Familiar (12 páginas): R$ 67; bundles R$ 97 (PB), R$ 137 (cor), R$ 197 (Legado). Peças e objetos com arte à parte, preço a consultar (sem preço fechado): Banner 60×90 cm preço a consultar, Polo com logo pequeno no peito preço a consultar, Carimbo de madeira preço a consultar, Broche/pin preço a consultar, Patch bordado preço a consultar, Tapete e quadro preço a consultar. Fluxo da peça: cotação, Pix integral da arte + peça cotada, arte final direto ao fornecedor/gráfica (YouDraw, Printi ou especialista), fornecedor produz e envia direto ao cliente, sem estoque, sem prazo fixo antes da cotação. Página: {BASE_URL}/pecas.html
+Manual Elite Familiar (12 páginas): R$ 67,00; bundles R$ 97,00 (PB), R$ 137,00 (cor), R$ 197,00 (Legado). Peças e objetos com preço fechado e arte/fretes à parte: Banner 60×90 cm R$ 149,90, Polo com logo pequeno no peito R$ 129,90 (bordado R$ 179,90), Carimbo de madeira R$ 99,90, Broche/pin R$ 79,90, Patch bordado R$ 49,90, Tapete R$ 299,90, Quadro R$ 149,90, Camiseta R$ 79,90, Caneca R$ 79,90, Chaveiro acrílico (kit 10) R$ 199,00. Fluxo da peça: pedido, frete confirmado, Pix integral da arte + peça + frete, arte final direto ao fornecedor/gráfica (YouDraw, Printi ou especialista), fornecedor produz e envia direto ao cliente, sem estoque, sem prazo fixo antes da confirmação do frete/prazo. Página: {BASE_URL}/pecas.html
 
 SOBRENOMES (exemplos originais personalizáveis)
 - Silva: árvore da floresta com raízes = origem, gerações e crescimento. Cores: verde (vida e renovação), bordô (coragem) e ouro (valor do nome). Lema: Raiz • Honra • Futuro. Página: https://grupoboacompra.github.io/brasao-legado/sobrenomes/silva.html
@@ -55,7 +55,7 @@ P: Qual a diferença entre preto e branco e colorido?
 R: A versão preto e branco (R$ 49,90) é a gravura de entrada, é 1 brasão em PNG + PDF. A colorida (R$ 89,90) é 1 brasão colorido + a versão preto e branco, com arquivo vetorial SVG. O Legado (R$ 149,90) é 1 brasão completo PB + cor, com PDF de quadro A3, folha de significado e arquivo para camiseta. Paga um, leva um brasão.
 
 P: O que eu recebo na entrega?
-R: Você recebe a arte digital pronta para quadro, camiseta, convite e presente: PNG de alta resolução e PDF em todos os pacotes; SVG vetor editável nos pacotes Família e Legado. Objetos físicos (banner, polo, carimbo, broche, patch, tapete, quadro) são produzidos depois do pedido, sem estoque, com a arte à parte.
+R: Você recebe a arte digital pronta para quadro, camiseta, convite e presente: PNG de alta resolução e PDF em todos os pacotes; SVG vetor editável nos pacotes Família e Legado. Objetos físicos (tapete, polo, quadro, banner, carimbo, broche, patch, camiseta, caneca, chaveiro) são produzidos depois do pedido, sem estoque, com a arte à parte.
 
 P: Quando recebo o brasão?
 R: O envio é imediato após a confirmação do pagamento integral no Pix, em todos os pacotes.
@@ -64,4 +64,4 @@ P: Como faço o pedido?
 R: Direto no site, sem Instagram: na página de pedido você preenche nome, e-mail, WhatsApp, os dois sobrenomes, a cor e o pacote; o site gera o código do pedido e o Pix (QR Code e copia-e-cola) na hora. Você paga o valor integral, envia o pedido pelo formulário e pode anexar o comprovante. Confirmado o pagamento, o envio do brasão é imediato.
 
 P: O que é o Elite Familiar?
-R: Elite Familiar é um manual de 12 páginas que embasa o brasão: código da família, ritual de reunião semanal, árvore de 4 gerações, regras da casa e legado. Custa R$ 67 sozinho, ou em bundle com o brasão: R$ 97 (PB), R$ 137 (cor) e R$ 197 (Legado).
+R: Elite Familiar é um manual de 12 páginas que embasa o brasão: código da família, ritual de reunião semanal, árvore de 4 gerações, regras da casa e legado. Custa R$ 67,00 sozinho, ou em bundle com o brasão: R$ 97,00 (PB), R$ 137,00 (cor) e R$ 197,00 (Legado).
